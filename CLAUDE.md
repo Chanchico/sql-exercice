@@ -123,6 +123,13 @@ number of attempts, hints used, and a short appreciation. Per level: a summary (
 and a grade (A–E). Maintain a short "à retravailler" list of concepts that should come back in later levels.
 Commit with `docs(progression): <what changed>`.
 
+**Memory between sessions**: the conversation is never a source of truth, a new chat starts with no memory.
+`PROGRESSION.md` is the only persistent state. At the start of every session, read it before answering anything.
+- The next hint level is always `Indices` column + 1 (max 3). Never rely on what was said earlier in the chat.
+- Every hint, attempt and solution is also logged in the `Journal` (date, question, event, e.g. "indice N1-Q03 2/3"),
+  and the file is committed and pushed **immediately** (a hint not written down is considered not given).
+- Never store the content of hints or solutions there, only the fact that they were given.
+
 ## 7. Practical
 
 - Stack: `docker compose up -d` → PostgreSQL 16 on `localhost:5432` (db/user/password `skyops`), pgAdmin on
