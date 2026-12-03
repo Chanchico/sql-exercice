@@ -1,0 +1,51 @@
+name: skyops
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: skyops-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-skyops}
+      POSTGRES_USER: ${POSTGRES_USER:-skyops}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-skyops}
+      TZ: Europe/Paris
+      PGTZ: Europe/Paris
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Exécutés automatiquement, dans l'ordre alphabétique, au PREMIER démarrage (volume vide)
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+      # Accès aux réponses depuis le conteneur : \i /exercices/niveau-01-bases/reponses/q01.sql
+      - ./exercices:/exercices:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: skyops-pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@skyops.dev}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-admin}
+      # Mode « bureau » : pas d'écran de connexion à pgAdmin (usage local uniquement)
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+      # Écoute en IPv4 (évite un crash sur les machines sans IPv6)
+      PGADMIN_LISTEN_ADDRESS: 0.0.0.0
+    ports:
+      - "${PGADMIN_PORT:-5050}:80"
+    volumes:
+      - pgadmin:/var/lib/pgadmin
+      - ./pgadmin/servers.json:/pgadmin4/servers.json:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  pgadmin:

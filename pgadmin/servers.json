@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "SkyOps (Docker)",
+      "Group": "Exercices SQL",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "skyops",
+      "Username": "skyops",
+      "SSLMode": "prefer"
+    }
+  }
+}

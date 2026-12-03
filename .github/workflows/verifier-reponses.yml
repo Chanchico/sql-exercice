@@ -1,0 +1,27 @@
+name: Vérifier les réponses SQL
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  rejouer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vérifier les noms de fichiers de réponse
+        run: |
+          mauvais=$(find exercices -path '*/reponses/*' -type f ! -name '.gitkeep' | grep -vE '/niveau-[0-9]{2}-[a-z0-9-]+/reponses/q[0-9]{2}\.sql$' || true)
+          if [ -n "$mauvais" ]; then
+            echo "Fichiers mal nommés (attendu : reponses/qNN.sql) :"; echo "$mauvais"; exit 1
+          fi
+
+      - name: Démarrer PostgreSQL et charger la base
+        run: |
+          docker compose up -d postgres
+          ./scripts/attendre_init.sh
+
+      - name: Rejouer toutes les réponses dans l'ordre
+        run: ./scripts/rejouer.sh

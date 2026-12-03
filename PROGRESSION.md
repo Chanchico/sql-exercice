@@ -1,0 +1,63 @@
+# Progression
+
+> Fichier tenu à jour par Claude après chaque correction, indice ou solution.
+> Légende : ⬜ à faire · ✅ validé · 🟡 correct, à améliorer · ❌ incorrect (en cours) · 💡 solution demandée
+
+## Tableau de bord
+
+| | |
+|---|---|
+| **Niveau en cours** | 1 — Les bases du `SELECT` |
+| **Niveaux terminés** | 0 / 10 |
+| **Questions validées** | 0 |
+| **Indices utilisés** | 0 |
+| **Solutions demandées** | 0 |
+| **Hygiène Git** | — (pas encore évaluée) |
+
+## Feuille de route
+
+| Niveau | Thème | Statut | Note |
+|---|---|---|---|
+| 1 | Les bases du `SELECT` | 🔵 en cours | — |
+| 2 | Agrégats, `GROUP BY`, `HAVING`, dates | 🔒 | — |
+| 3 | Jointures (internes, externes, auto-jointures, anti-jointures) | 🔒 | — |
+| 4 | Sous-requêtes, `EXISTS`, opérateurs ensemblistes | 🔒 | — |
+| 5 | CTE, texte, expressions régulières, fuseaux horaires, `generate_series` | 🔒 | — |
+| 6 | Fonctions de fenêtrage | 🔒 | — |
+| 7 | CTE récursives, `jsonb`, tableaux, intervalles (`tstzrange`) | 🔒 | — |
+| 8 | Patterns experts : gaps & islands, division relationnelle, pivot, `LATERAL`, qualité de données | 🔒 | — |
+| 9 | Modification des données & DDL : `MERGE`, contraintes, vues, transactions | 🔒 | — |
+| 10 | Performance & programmation : `EXPLAIN`, index, partitions, PL/pgSQL, triggers, RLS | 🔒 | — |
+
+## Niveau 1 — Les bases du `SELECT`
+
+| Question | Statut | Tentatives | Indices | Appréciation |
+|---|---|---|---|---|
+| N1-Q01 | ⬜ | 0 | 0 | |
+| N1-Q02 | ⬜ | 0 | 0 | |
+| N1-Q03 | ⬜ | 0 | 0 | |
+| N1-Q04 | ⬜ | 0 | 0 | |
+| N1-Q05 | ⬜ | 0 | 0 | |
+| N1-Q06 | ⬜ | 0 | 0 | |
+| N1-Q07 | ⬜ | 0 | 0 | |
+| N1-Q08 | ⬜ | 0 | 0 | |
+| N1-Q09 | ⬜ | 0 | 0 | |
+| N1-Q10 | ⬜ | 0 | 0 | |
+| N1-Q11 (défi) | ⬜ | 0 | 0 | |
+| N1-Q12 (bonus) | ⬜ | 0 | 0 | |
+
+**Bilan du niveau** : —
+
+## Points forts
+
+—
+
+## À retravailler
+
+—
+
+## Journal
+
+| Date | Événement |
+|---|---|
+| 2026-12-03 | Mise en place du dépôt, de la base SkyOps et du niveau 1 |
