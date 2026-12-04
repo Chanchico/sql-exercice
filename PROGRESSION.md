@@ -33,7 +33,7 @@
 
 | Question | Statut | Tentatives | Indices | Appréciation |
 |---|---|---|---|---|
-| N1-Q01 | ⬜ | 0 | 0 | |
+| N1-Q01 | ❌ | 1 | 0 | Tri demandé (du plus ancien au plus récent) absent ; en-tête du fichier non conforme |
 | N1-Q02 | ⬜ | 0 | 0 | |
 | N1-Q03 | ⬜ | 0 | 0 | |
 | N1-Q04 | ⬜ | 0 | 0 | |
@@ -54,7 +54,8 @@
 
 ## À retravailler
 
-—
+- Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
+- Git : historique brouillon (revert inutile, HEAD détaché, messages `suite`, guillemet dans un message de commit)
 
 ## Journal
 
@@ -63,3 +64,4 @@
 | 2026-12-03 | Mise en place du dépôt, de la base SkyOps et du niveau 1 |
 | 2026-12-04 | indice N1-Q11 1/3 |
 | 2026-12-04 | indice N1-Q12 1/3 |
+| 2026-12-05 | réponse N1-Q01 : ❌ (tentative 1) |
