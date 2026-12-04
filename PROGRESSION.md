@@ -34,7 +34,7 @@
 | Question | Statut | Tentatives | Indices | Appréciation |
 |---|---|---|---|---|
 | N1-Q01 | ✅ | 3 | 0 | ❌ → 🟡 → ✅ : tri ajouté puis critère secondaire (nom) pour un résultat déterministe. Le fix a été commité sous la mauvaise référence (n1-q03) |
-| N1-Q02 | ⬜ | 0 | 0 | |
+| N1-Q02 | ❌ | 1 | 0 | Lignes manquantes : l'énoncé a deux critères, un seul est traité. Bon réflexe sur le tri secondaire |
 | N1-Q03 | ⬜ | 0 | 0 | |
 | N1-Q04 | ⬜ | 0 | 0 | |
 | N1-Q05 | ⬜ | 0 | 0 | |
@@ -54,6 +54,8 @@
 
 ## À retravailler
 
+- Lire l'énoncé en entier : repérer chaque critère (et/ou) avant d'écrire le `WHERE`
+- Git : référence de question dans les messages de commit (`n2-q02` au lieu de `n1-q02`, `n1-q03` pour un fix de Q01)
 - Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
 - Git : historique brouillon (revert inutile, HEAD détaché, messages `suite`, guillemet dans un message de commit)
 
@@ -67,3 +69,4 @@
 | 2026-12-05 | réponse N1-Q01 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q01 : 🟡 (tentative 2) |
 | 2026-12-05 | réponse N1-Q01 : ✅ (tentative 3) |
+| 2026-12-05 | réponse N1-Q02 : ❌ (tentative 1) |
