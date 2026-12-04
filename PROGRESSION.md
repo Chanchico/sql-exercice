@@ -33,7 +33,7 @@
 
 | Question | Statut | Tentatives | Indices | Appréciation |
 |---|---|---|---|---|
-| N1-Q01 | 🟡 | 2 | 0 | ❌ → 🟡 : tri ajouté. À améliorer : tri non déterministe en cas d'égalité (5 constructeurs en 2014), pas de critère secondaire |
+| N1-Q01 | ✅ | 3 | 0 | ❌ → 🟡 → ✅ : tri ajouté puis critère secondaire (nom) pour un résultat déterministe. Le fix a été commité sous la mauvaise référence (n1-q03) |
 | N1-Q02 | ⬜ | 0 | 0 | |
 | N1-Q03 | ⬜ | 0 | 0 | |
 | N1-Q04 | ⬜ | 0 | 0 | |
@@ -54,7 +54,6 @@
 
 ## À retravailler
 
-- Tri déterministe : critère secondaire en cas d'égalité
 - Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
 - Git : historique brouillon (revert inutile, HEAD détaché, messages `suite`, guillemet dans un message de commit)
 
@@ -67,3 +66,4 @@
 | 2026-12-04 | indice N1-Q12 1/3 |
 | 2026-12-05 | réponse N1-Q01 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q01 : 🟡 (tentative 2) |
+| 2026-12-05 | réponse N1-Q01 : ✅ (tentative 3) |
