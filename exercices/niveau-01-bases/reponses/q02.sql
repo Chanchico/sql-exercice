@@ -1,4 +1,4 @@
--- N1-Q02 : Nom des modèle de catégorie voilure fixe du plus endurant au moins endurant
+-- N1-Q02 : Nom des modèle de catégorie voilure fixe ou vtol du plus endurant au moins endurant
 SELECT
     name,
     category,
