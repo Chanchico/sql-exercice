@@ -9,7 +9,7 @@
 |---|---|
 | **Niveau en cours** | 1 — Les bases du `SELECT` |
 | **Niveaux terminés** | 0 / 10 |
-| **Questions validées** | 0 |
+| **Questions validées** | 2 |
 | **Indices utilisés** | 2 |
 | **Solutions demandées** | 0 |
 | **Hygiène Git** | — (pas encore évaluée) |
@@ -34,7 +34,7 @@
 | Question | Statut | Tentatives | Indices | Appréciation |
 |---|---|---|---|---|
 | N1-Q01 | ✅ | 3 | 0 | ❌ → 🟡 → ✅ : tri ajouté puis critère secondaire (nom) pour un résultat déterministe. Le fix a été commité sous la mauvaise référence (n1-q03) |
-| N1-Q02 | ❌ | 1 | 0 | Lignes manquantes : l'énoncé a deux critères, un seul est traité. Bon réflexe sur le tri secondaire |
+| N1-Q02 | ✅ | 2 | 0 | ❌ → ✅ : critère VTOL ajouté (lecture incomplète de l'énoncé au 1er essai). Tri secondaire correct |
 | N1-Q03 | ⬜ | 0 | 0 | |
 | N1-Q04 | ⬜ | 0 | 0 | |
 | N1-Q05 | ⬜ | 0 | 0 | |
@@ -70,3 +70,4 @@
 | 2026-12-05 | réponse N1-Q01 : 🟡 (tentative 2) |
 | 2026-12-05 | réponse N1-Q01 : ✅ (tentative 3) |
 | 2026-12-05 | réponse N1-Q02 : ❌ (tentative 1) |
+| 2026-12-05 | réponse N1-Q02 : ✅ (tentative 2) |
