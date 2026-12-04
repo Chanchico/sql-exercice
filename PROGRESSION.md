@@ -10,7 +10,7 @@
 | **Niveau en cours** | 1 — Les bases du `SELECT` |
 | **Niveaux terminés** | 0 / 10 |
 | **Questions validées** | 0 |
-| **Indices utilisés** | 0 |
+| **Indices utilisés** | 1 |
 | **Solutions demandées** | 0 |
 | **Hygiène Git** | — (pas encore évaluée) |
 
@@ -43,7 +43,7 @@
 | N1-Q08 | ⬜ | 0 | 0 | |
 | N1-Q09 | ⬜ | 0 | 0 | |
 | N1-Q10 | ⬜ | 0 | 0 | |
-| N1-Q11 (défi) | ⬜ | 0 | 0 | |
+| N1-Q11 (défi) | ⬜ | 0 | 1 | |
 | N1-Q12 (bonus) | ⬜ | 0 | 0 | |
 
 **Bilan du niveau** : —
@@ -61,3 +61,4 @@
 | Date | Événement |
 |---|---|
 | 2026-12-03 | Mise en place du dépôt, de la base SkyOps et du niveau 1 |
+| 2026-12-04 | indice N1-Q11 1/3 |
