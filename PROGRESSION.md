@@ -71,3 +71,4 @@
 | 2026-12-05 | réponse N1-Q01 : ✅ (tentative 3) |
 | 2026-12-05 | réponse N1-Q02 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q02 : ✅ (tentative 2) |
+| 2026-12-05 | réponse N1-Q02 : re-vérifiée après commit de l'en-tête, toujours ✅ (pas de nouvelle tentative) |
