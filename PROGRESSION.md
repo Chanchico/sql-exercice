@@ -9,7 +9,7 @@
 |---|---|
 | **Niveau en cours** | 1 — Les bases du `SELECT` |
 | **Niveaux terminés** | 0 / 10 |
-| **Questions validées** | 6 |
+| **Questions validées** | 7 |
 | **Indices utilisés** | 2 |
 | **Solutions demandées** | 0 |
 | **Hygiène Git** | — (pas encore évaluée) |
@@ -39,7 +39,7 @@
 | N1-Q04 | ✅ | 2 | 0 | 🟡 → ✅ : retouche après remarques (parenthèses et `IS NOT NULL` retirés). Original : Résultat correct du 1er coup. `DISTINCT (country_code)` : les parenthèses laissent croire que DISTINCT est une fonction (il porte sur toute la ligne du `SELECT`). Message de commit avec fautes (`list`, `un moins`) |
 | N1-Q05 | ✅ | 2 | 0 | ❌ → ✅ : colonne `city` ajoutée. Filtre, tri déterministe et lisibilité corrects. Commits : fautes (`colone`), référence `n1:05` mal formée |
 | N1-Q06 | ✅ | 2 | 0 | ❌ → ✅ : ordre des colonnes corrigé. Filtres parenthésés et tri corrects. Fautes dans les messages de commit |
-| N1-Q07 | ❌ | 1 | 0 | Logique et lignes correctes, mais alias `ratio_charge_poid` au lieu de `ratio_charge_poids` (3e écart avec les noms/colonnes imposés). Condition `!= 0` fonctionne mais `> 0` serait plus lisible |
+| N1-Q07 | ✅ | 2 | 0 | ❌ → ✅ : alias corrigé en `ratio_charge_poids`, condition `> 0` plus lisible. 2 commits de correction pour une seule faute (à regrouper) |
 | N1-Q08 | ⬜ | 0 | 0 | |
 | N1-Q09 | ⬜ | 0 | 0 | |
 | N1-Q10 | ⬜ | 0 | 0 | |
@@ -85,3 +85,4 @@
 | 2026-12-05 | réponse N1-Q06 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q06 : ✅ (tentative 2) |
 | 2026-12-05 | réponse N1-Q07 : ❌ (tentative 1) |
+| 2026-12-05 | réponse N1-Q07 : ✅ (tentative 2) |
