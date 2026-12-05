@@ -9,7 +9,7 @@
 |---|---|
 | **Niveau en cours** | 1 — Les bases du `SELECT` |
 | **Niveaux terminés** | 0 / 10 |
-| **Questions validées** | 5 |
+| **Questions validées** | 6 |
 | **Indices utilisés** | 2 |
 | **Solutions demandées** | 0 |
 | **Hygiène Git** | — (pas encore évaluée) |
@@ -38,7 +38,7 @@
 | N1-Q03 | ✅ | 1 | 0 | Correct du 1er coup : `IS NULL` écarté (2 prix NULL sur 23 modèles, piège évité avec `DESC`), tri secondaire déterministe. Fichier d'abord nommé `q.03.sql` (corrigé en `q03.sql`) ; message de commit initial avec double espace et faute d'accord |
 | N1-Q04 | ✅ | 2 | 0 | 🟡 → ✅ : retouche après remarques (parenthèses et `IS NOT NULL` retirés). Original : Résultat correct du 1er coup. `DISTINCT (country_code)` : les parenthèses laissent croire que DISTINCT est une fonction (il porte sur toute la ligne du `SELECT`). Message de commit avec fautes (`list`, `un moins`) |
 | N1-Q05 | ✅ | 2 | 0 | ❌ → ✅ : colonne `city` ajoutée. Filtre, tri déterministe et lisibilité corrects. Commits : fautes (`colone`), référence `n1:05` mal formée |
-| N1-Q06 | ❌ | 1 | 0 | Filtres (`LIKE`, `AND`/`OR` parenthésés) et tri corrects, mais ordre des colonnes inversé (`last_name, first_name` au lieu de `first_name, last_name`). 2e fois que les colonnes de l'énoncé ne sont pas respectées |
+| N1-Q06 | ✅ | 2 | 0 | ❌ → ✅ : ordre des colonnes corrigé. Filtres parenthésés et tri corrects. Fautes dans les messages de commit |
 | N1-Q07 | ⬜ | 0 | 0 | |
 | N1-Q08 | ⬜ | 0 | 0 | |
 | N1-Q09 | ⬜ | 0 | 0 | |
@@ -83,3 +83,4 @@
 | 2026-12-05 | réponse N1-Q05 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q05 : ✅ (tentative 2) |
 | 2026-12-05 | réponse N1-Q06 : ❌ (tentative 1) |
+| 2026-12-05 | réponse N1-Q06 : ✅ (tentative 2) |
