@@ -43,7 +43,7 @@
 | N1-Q08 | ✅ | 2 | 0 | 🟡 → ✅ : bornes du `WHERE` écrites avec fuseau explicite, colonne non transformée, résultat indépendant du fuseau de session (vérifié en UTC et Los Angeles). Bonne compréhension des fuseaux après plusieurs questions |
 | N1-Q09 | ✅ | 1 | 0 | Correct du 1er coup (24 missions) : `IS NULL` bien utilisé (et non `= NULL`), tri par code. Table non qualifiée (`missions` au lieu de `ops.missions`) : fonctionne grâce au `search_path` par défaut, qualifier reste plus robuste. Fautes dans les messages de commit |
 | N1-Q10 | ✅ | 2 | 0 | ❌ → ✅ : départage par `serial_number` ajouté. `CASE` et filtre annuel corrects. Table non qualifiée (`drones`, fonctionne via `search_path`). Référence de commit initiale inversée (`q1-n10`) |
-| N1-Q11 (défi) | 🟡 | 2 | 1 | ❌ → 🟡 : ordre des colonnes corrigé, `trim` inutile retiré, piège du `NULL` maîtrisé (416 lignes). À améliorer : requête de debug commentée toujours dans le fichier, en-tête sans `:`, table non qualifiée |
+| N1-Q11 (défi) | ✅ | 2 | 1 | ❌ → 🟡 → ✅ : ordre des colonnes corrigé, `trim` inutile retiré, commentaires de debug supprimés, table qualifiée `fleet.drones`. Piège du `NULL` maîtrisé (416 lignes). Détail : en-tête `N1-Q11:` sans espace avant les deux-points |
 | N1-Q12 (bonus) | ⬜ | 0 | 1 | |
 
 **Bilan du niveau** : —
@@ -94,3 +94,4 @@
 | 2026-12-05 | réponse N1-Q10 : ✅ (tentative 2) |
 | 2026-12-05 | réponse N1-Q11 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q11 : 🟡 (tentative 2) |
+| 2026-12-05 | réponse N1-Q11 : ✅ après refactor (tentative 2) |
