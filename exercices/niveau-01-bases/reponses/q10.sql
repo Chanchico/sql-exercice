@@ -15,4 +15,4 @@ WHERE
         YEAR
         FROM acquired_on
     ) = 2025
-ORDER BY acquired_on DESC;
+ORDER BY acquired_on DESC, serial_number ASC;
