@@ -11,4 +11,4 @@ docker compose down -v
 docker compose up -d
 
 ./scripts/attendre_init.sh
-echo "Base prête. pgAdmin : http://localhost:5050"
+echo "Base prête : localhost:5432 (base skyops)."

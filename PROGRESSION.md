@@ -1,35 +1,88 @@
 # Progression
 
-> Fichier tenu à jour par Claude après chaque correction, indice ou solution.
-> Légende : ⬜ à faire · ✅ validé · 🟡 correct, à améliorer · ❌ incorrect (en cours) · 💡 solution demandée
+> Fichier tenu à jour par Claude après chaque correction, indice, solution et bilan.
+> Légende : ⬜ à faire · ✅ validé · 🟡 correct, à améliorer · ❌ incorrect (en cours) · 💡 solution demandée · ⭐ approfondissement
 
 ## Tableau de bord
 
 | | |
 |---|---|
-| **Niveau en cours** | 1 — Les bases du `SELECT` |
-| **Niveaux terminés** | 0 / 10 |
-| **Questions validées** | 12 |
-| **Indices utilisés** | 3 |
-| **Solutions demandées** | 0 |
-| **Hygiène Git** | — (pas encore évaluée) |
+| **Semaine** | 1 / 13 (début le lundi 7 décembre 2026) — voir `docs/PLANNING.md` |
+| **Module en cours** | M0 — Fondations |
+| **Niveau SQL en cours** | 2 — Agrégats |
+| **Niveaux SQL terminés** | 1 / 10 |
+| **Modules terminés** | 0 / 5 (phase 1) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) |
+| **Indices / solutions** | 3 / 0 |
+| **Hygiène Git** | C — en progrès, voir « À retravailler » |
+| **Prochain bilan** | fin de semaine 2 (20 décembre) |
 
-## Feuille de route
+## Parcours data engineering
+
+| Module | Thème | Statut | Note |
+|---|---|---|---|
+| M0 | Fondations : poste de travail, Git avancé, bash, Python, CI | 🔵 en cours | — |
+| M1 | Docker & Terraform (GCP) | 🔒 | — |
+| M2 | Orchestration (Kestra, data lake GCS) | 🔒 | — |
+| M3 | Entrepôt de données (BigQuery) | 🔒 | — |
+| M4 | Analytics engineering (dbt, CI dbt) | 🔒 | — |
+| P | Projet final (OpenSky Network) | 🔒 | — |
+| *Phase 2* | M8 Kubernetes · M7 Streaming · M6 Spark · M5 Bruin | 🔒 | — |
+
+### M0 — Fondations
+
+| Exercice | Statut | Tentatives | Indices | Temps | Appréciation |
+|---|---|---|---|---|---|
+| M0-E01 Poste de travail | ⬜ | 0 | 0 | | |
+| M0-E02 Configurer Git | ⬜ | 0 | 0 | | |
+| M0-E03 Protéger `main` | ⬜ | 0 | 0 | | |
+| M0-E04 Conflit | ⬜ | 0 | 0 | | |
+| M0-E05 Rebase | ⬜ | 0 | 0 | | |
+| M0-E06 Script bash | ⬜ | 0 | 0 | | |
+| M0-E07 Projet uv | ⬜ | 0 | 0 | | |
+| M0-E08 Fonction et tests | ⬜ | 0 | 0 | | |
+| M0-E09 Script d'export | ⬜ | 0 | 0 | | |
+| M0-E10 Première CI | ⬜ | 0 | 0 | | |
+| M0-E11 (défi) Test d'intégration | ⬜ | 0 | 0 | | |
+| M0-E12 (bonus) pre-commit | ⬜ | 0 | 0 | | |
+
+**Bilan du module** : —
+
+## Parcours SQL
 
 | Niveau | Thème | Statut | Note |
 |---|---|---|---|
-| 1 | Les bases du `SELECT` | 🔵 en cours | — |
-| 2 | Agrégats, `GROUP BY`, `HAVING`, dates | 🔒 | — |
+| 1 | Les bases du `SELECT` | ✅ terminé (PR mergée le 5 déc.) | B |
+| 2 | Agrégats, `GROUP BY`, `HAVING`, dates | 🔵 en cours | — |
 | 3 | Jointures (internes, externes, auto-jointures, anti-jointures) | 🔒 | — |
 | 4 | Sous-requêtes, `EXISTS`, opérateurs ensemblistes | 🔒 | — |
 | 5 | CTE, texte, expressions régulières, fuseaux horaires, `generate_series` | 🔒 | — |
 | 6 | Fonctions de fenêtrage | 🔒 | — |
-| 7 | CTE récursives, `jsonb`, tableaux, intervalles (`tstzrange`) | 🔒 | — |
-| 8 | Patterns experts : gaps & islands, division relationnelle, pivot, `LATERAL`, qualité de données | 🔒 | — |
-| 9 | Modification des données & DDL : `MERGE`, contraintes, vues, transactions | 🔒 | — |
-| 10 | Performance & programmation : `EXPLAIN`, index, partitions, PL/pgSQL, triggers, RLS | 🔒 | — |
+| 7 | CTE récursives, `jsonb`, tableaux, intervalles (`tstzrange`) — *phase 2* | 🔒 | — |
+| 8 | Patterns experts : gaps & islands, division relationnelle, pivot, `LATERAL`, qualité de données — *phase 2* | 🔒 | — |
+| 9 | Modification des données & DDL : `MERGE`, contraintes, vues, transactions — *phase 2* | 🔒 | — |
+| 10 | Performance & programmation : `EXPLAIN`, index, partitions, PL/pgSQL, triggers, RLS — *phase 2* | 🔒 | — |
 
-## Niveau 1 — Les bases du `SELECT`
+### Niveau 2 — Agrégats
+
+| Question | Statut | Tentatives | Indices | Temps | Appréciation |
+|---|---|---|---|---|---|
+| N2-Q01 | ⬜ | 0 | 0 | | |
+| N2-Q02 | ⬜ | 0 | 0 | | |
+| N2-Q03 | ⬜ | 0 | 0 | | |
+| N2-Q04 | ⬜ | 0 | 0 | | |
+| N2-Q05 | ⬜ | 0 | 0 | | |
+| N2-Q06 | ⬜ | 0 | 0 | | |
+| N2-Q07 | ⬜ | 0 | 0 | | |
+| N2-Q08 | ⬜ | 0 | 0 | | |
+| N2-Q09 | ⬜ | 0 | 0 | | |
+| N2-Q10 | ⬜ | 0 | 0 | | |
+| N2-Q11 (défi) | ⬜ | 0 | 0 | | |
+| N2-Q12 (bonus) | ⬜ | 0 | 0 | | |
+
+**Bilan du niveau** : —
+
+### Niveau 1 — Les bases du `SELECT` ✅
 
 | Question | Statut | Tentatives | Indices | Appréciation |
 |---|---|---|---|---|
@@ -46,23 +99,26 @@
 | N1-Q11 (défi) | ✅ | 2 | 1 | ❌ → 🟡 → ✅ : ordre des colonnes corrigé, `trim` inutile retiré, commentaires de debug supprimés, table qualifiée `fleet.drones`. Piège du `NULL` maîtrisé (416 lignes). Détail : en-tête `N1-Q11:` sans espace avant les deux-points |
 | N1-Q12 (bonus) | ✅ | 2 | 2 | 🟡 → ✅ : tri sémantique correct (version découpée en 3 entiers), `JOIN` sur le nom du modèle (variante valable). En-tête corrigé (« la plus récente »), commentaire personnel et espaces retirés. 2 indices utilisés |
 
-**Bilan du niveau** : —
+**Bilan du niveau — note B** : 12 questions validées sur 12, 3 indices, aucune solution demandée. Le SQL est
+compris (pièges du `NULL`, fuseaux horaires, tri sémantique). La note n'est pas A à cause du nombre
+d'allers-retours (13 retours ❌, 🟡 ou refus avant validation, pour 12 questions), presque tous dus à la lecture de
+l'énoncé (colonnes, ordre, alias, tri) et non au SQL. Temps total ≈ 9–10 h.
+Hygiène Git : C, avec beaucoup de fautes dans les messages et de mauvaises références, mais une nette
+amélioration en fin de niveau.
 
 ## Points forts
 
-—
+- Pièges du `NULL` maîtrisés (`IS NULL`, `NULL` en tête du tri décroissant, `<>` qui exclut les `NULL`)
+- Bonne compréhension des fuseaux horaires (N1-Q08 vérifiée en UTC et à Los Angeles)
+- Persévérance : aucune solution demandée, chaque remarque prise en compte jusqu'au ✅
 
 ## À retravailler
 
-- Respecter exactement la liste des colonnes demandées, ordre compris (N1-Q05 : `city` oubliée ; N1-Q06 : ordre inversé ; N1-Q07 : alias mal orthographié ; N1-Q11 : ordre inversé)
-- Lire l'énoncé en entier : repérer chaque critère (et/ou) avant d'écrire le `WHERE`
-- Git : référence de question dans les messages de commit (`n2-q02` au lieu de `n1-q02`, `n1-q03` pour un fix de Q01)
-- Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
+- Lire l'énoncé en entier et respecter **exactement** colonnes, ordre, alias et tri → `docs/CHECKLIST.md` avant chaque `réponse:`
+- Messages de commit : bonne référence (`n2-q03`, `m0-e06`), orthographe relue, un message qui dit ce que fait le changement
+- Fichiers de réponse : nom `qNN.sql`, en-tête `-- N2-Qnn : titre`, pas de code de debug, tables qualifiées
+- Historique Git propre (pas de revert inutile, pas de HEAD détaché, pas de message `suite`) → travaillé en M0-E04 et M0-E05
 - `DISTINCT` n'est pas une fonction : pas de parenthèses autour de la colonne
-- Git : format de référence `n1-q05` (pas `n1:05`) ; relire l'orthographe des messages
-- Hygiène des fichiers de réponse : pas de code commenté / debug, en-tête `-- N1-Qnn : titre`, tables qualifiées par leur schéma
-- Git : nom de fichier `qNN.sql` à vérifier avant commit ; messages de commit soignés (espaces, orthographe)
-- Git : historique brouillon (revert inutile, HEAD détaché, messages `suite`, guillemet dans un message de commit)
 
 ## Journal
 
@@ -98,3 +154,5 @@
 | 2026-12-05 | indice N1-Q12 2/3 |
 | 2026-12-05 | réponse N1-Q12 : 🟡 (tentative 1) |
 | 2026-12-05 | réponse N1-Q12 : ✅ après refactor (tentative 2) |
+| 2026-12-05 | PR niveau-01 mergée dans `main` : niveau 1 terminé (note B) |
+| 2026-12-05 | projet : passage au parcours data engineering (15 h/semaine, phase 2 validée). Publication du module 0 et du niveau SQL 2 |

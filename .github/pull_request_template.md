@@ -1,12 +1,12 @@
-## Niveau
+## Niveau ou module
 
-<!-- ex. : Niveau 1 — Les bases du SELECT -->
+<!-- ex. : Niveau 2 — Agrégats   /   Module 0 — Fondations -->
 
-## Questions traitées
+## Exercices traités
 
-| Question | Statut (✅ / 🟡 / 💡 solution demandée) | Fichier |
+| Référence | Statut (✅ / 🟡 / 💡 solution demandée) | Temps passé |
 |---|---|---|
-| N?-Q01 | | `reponses/q01.sql` |
+| N?-Q01 / M?-E01 | | |
 
 ## Ce que j'ai appris
 
@@ -18,8 +18,9 @@
 
 ## Vérifications
 
-- [ ] Une branche dédiée au niveau, partie d'un `main` à jour
-- [ ] Un commit par question, messages au format `feat(nX-qYY): ...` / `fix(nX-qYY): ...`
-- [ ] Chaque fichier commence par l'en-tête `-- NX-QYY : ...` et s'exécute avec `psql`
-- [ ] La vérification GitHub Actions est verte
+- [ ] Une branche dédiée (`niveau-XX` ou `module-XX`), partie d'un `main` à jour
+- [ ] Des commits ciblés, messages au format `feat(nX-qYY): ...` / `feat(mX-eYY): ...`
+- [ ] SQL : chaque fichier commence par l'en-tête `-- NX-QYY : ...` et s'exécute avec `psql`
+- [ ] Aucun secret commité (`.env`, clé `*.json`, mot de passe)
+- [ ] Toutes les vérifications GitHub Actions sont vertes
 - [ ] `PROGRESSION.md` est à jour
