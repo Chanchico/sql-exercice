@@ -43,7 +43,7 @@
 | N1-Q08 | ✅ | 2 | 0 | 🟡 → ✅ : bornes du `WHERE` écrites avec fuseau explicite, colonne non transformée, résultat indépendant du fuseau de session (vérifié en UTC et Los Angeles). Bonne compréhension des fuseaux après plusieurs questions |
 | N1-Q09 | ✅ | 1 | 0 | Correct du 1er coup (24 missions) : `IS NULL` bien utilisé (et non `= NULL`), tri par code. Table non qualifiée (`missions` au lieu de `ops.missions`) : fonctionne grâce au `search_path` par défaut, qualifier reste plus robuste. Fautes dans les messages de commit |
 | N1-Q10 | ✅ | 2 | 0 | ❌ → ✅ : départage par `serial_number` ajouté. `CASE` et filtre annuel corrects. Table non qualifiée (`drones`, fonctionne via `search_path`). Référence de commit initiale inversée (`q1-n10`) |
-| N1-Q11 (défi) | ⬜ | 0 | 1 | |
+| N1-Q11 (défi) | ❌ | 1 | 1 | Piège du `NULL` bien identifié (`OR nickname IS NULL`), mais ordre des colonnes inversé (`serial_number, drone_id` au lieu de `drone_id, serial_number`) : 4e écart sur les colonnes imposées. Commentaires de debug laissés dans le fichier ; en-tête sans le `:` de la convention |
 | N1-Q12 (bonus) | ⬜ | 0 | 1 | |
 
 **Bilan du niveau** : —
@@ -54,7 +54,7 @@
 
 ## À retravailler
 
-- Respecter exactement la liste des colonnes demandées, ordre compris (N1-Q05 : `city` oubliée ; N1-Q06 : ordre inversé ; N1-Q07 : alias mal orthographié)
+- Respecter exactement la liste des colonnes demandées, ordre compris (N1-Q05 : `city` oubliée ; N1-Q06 : ordre inversé ; N1-Q07 : alias mal orthographié ; N1-Q11 : ordre inversé)
 - Lire l'énoncé en entier : repérer chaque critère (et/ou) avant d'écrire le `WHERE`
 - Git : référence de question dans les messages de commit (`n2-q02` au lieu de `n1-q02`, `n1-q03` pour un fix de Q01)
 - Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
@@ -91,3 +91,4 @@
 | 2026-12-05 | réponse N1-Q09 : ✅ (tentative 1) |
 | 2026-12-05 | réponse N1-Q10 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q10 : ✅ (tentative 2) |
+| 2026-12-05 | réponse N1-Q11 : ❌ (tentative 1) |
