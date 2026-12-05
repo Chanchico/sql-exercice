@@ -9,7 +9,7 @@
 |---|---|
 | **Niveau en cours** | 1 — Les bases du `SELECT` |
 | **Niveaux terminés** | 0 / 10 |
-| **Questions validées** | 2 |
+| **Questions validées** | 3 |
 | **Indices utilisés** | 2 |
 | **Solutions demandées** | 0 |
 | **Hygiène Git** | — (pas encore évaluée) |
@@ -35,7 +35,7 @@
 |---|---|---|---|---|
 | N1-Q01 | ✅ | 3 | 0 | ❌ → 🟡 → ✅ : tri ajouté puis critère secondaire (nom) pour un résultat déterministe. Le fix a été commité sous la mauvaise référence (n1-q03) |
 | N1-Q02 | ✅ | 2 | 0 | ❌ → ✅ : critère VTOL ajouté (lecture incomplète de l'énoncé au 1er essai). Tri secondaire correct |
-| N1-Q03 | ⬜ | 0 | 0 | |
+| N1-Q03 | ✅ | 1 | 0 | Correct du 1er coup : `IS NULL` écarté (2 prix NULL sur 23 modèles, piège évité avec `DESC`), tri secondaire déterministe. Fichier d'abord nommé `q.03.sql` (corrigé en `q03.sql`) ; message de commit initial avec double espace et faute d'accord |
 | N1-Q04 | ⬜ | 0 | 0 | |
 | N1-Q05 | ⬜ | 0 | 0 | |
 | N1-Q06 | ⬜ | 0 | 0 | |
@@ -57,6 +57,7 @@
 - Lire l'énoncé en entier : repérer chaque critère (et/ou) avant d'écrire le `WHERE`
 - Git : référence de question dans les messages de commit (`n2-q02` au lieu de `n1-q02`, `n1-q03` pour un fix de Q01)
 - Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
+- Git : nom de fichier `qNN.sql` à vérifier avant commit ; messages de commit soignés (espaces, orthographe)
 - Git : historique brouillon (revert inutile, HEAD détaché, messages `suite`, guillemet dans un message de commit)
 
 ## Journal
@@ -72,3 +73,5 @@
 | 2026-12-05 | réponse N1-Q02 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q02 : ✅ (tentative 2) |
 | 2026-12-05 | réponse N1-Q02 : re-vérifiée après commit de l'en-tête, toujours ✅ (pas de nouvelle tentative) |
+| 2026-12-05 | réponse N1-Q03 : refusée (fichier `q.03.sql` mal nommé, pas de tentative) |
+| 2026-12-05 | réponse N1-Q03 : ✅ (tentative 1) |
