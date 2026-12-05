@@ -40,7 +40,7 @@
 | N1-Q05 | ✅ | 2 | 0 | ❌ → ✅ : colonne `city` ajoutée. Filtre, tri déterministe et lisibilité corrects. Commits : fautes (`colone`), référence `n1:05` mal formée |
 | N1-Q06 | ✅ | 2 | 0 | ❌ → ✅ : ordre des colonnes corrigé. Filtres parenthésés et tri corrects. Fautes dans les messages de commit |
 | N1-Q07 | ✅ | 2 | 0 | ❌ → ✅ : alias corrigé en `ratio_charge_poids`, condition `> 0` plus lisible. 2 commits de correction pour une seule faute (à regrouper) |
-| N1-Q08 | 🟡 | 1 | 0 | Résultat correct (20 vols, dont 1 sans atterrissage). Comparaison `timestamp` local vs `timestamptz` (types mélangés, dépend du fuseau de session) et fonction appliquée à la colonne filtrée. Colonnes `takeoff_at`/`landing_at` converties en `timestamp` sans fuseau |
+| N1-Q08 | ✅ | 2 | 0 | 🟡 → ✅ : bornes du `WHERE` écrites avec fuseau explicite, colonne non transformée, résultat indépendant du fuseau de session (vérifié en UTC et Los Angeles). Bonne compréhension des fuseaux après plusieurs questions |
 | N1-Q09 | ⬜ | 0 | 0 | |
 | N1-Q10 | ⬜ | 0 | 0 | |
 | N1-Q11 (défi) | ⬜ | 0 | 1 | |
@@ -58,7 +58,6 @@
 - Lire l'énoncé en entier : repérer chaque critère (et/ou) avant d'écrire le `WHERE`
 - Git : référence de question dans les messages de commit (`n2-q02` au lieu de `n1-q02`, `n1-q03` pour un fix de Q01)
 - Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
-- Fuseaux : comparer des valeurs de même type (`timestamptz` avec `timestamptz`), ne pas appliquer de fonction à la colonne filtrée
 - `DISTINCT` n'est pas une fonction : pas de parenthèses autour de la colonne
 - Git : format de référence `n1-q05` (pas `n1:05`) ; relire l'orthographe des messages
 - Git : nom de fichier `qNN.sql` à vérifier avant commit ; messages de commit soignés (espaces, orthographe)
@@ -88,3 +87,4 @@
 | 2026-12-05 | réponse N1-Q07 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q07 : ✅ (tentative 2) |
 | 2026-12-05 | réponse N1-Q08 : 🟡 (tentative 1) |
+| 2026-12-05 | réponse N1-Q08 : ✅ après refactor (tentative 2) |
