@@ -9,7 +9,7 @@
 |---|---|
 | **Niveau en cours** | 1 — Les bases du `SELECT` |
 | **Niveaux terminés** | 0 / 10 |
-| **Questions validées** | 8 |
+| **Questions validées** | 9 |
 | **Indices utilisés** | 2 |
 | **Solutions demandées** | 0 |
 | **Hygiène Git** | — (pas encore évaluée) |
@@ -41,7 +41,7 @@
 | N1-Q06 | ✅ | 2 | 0 | ❌ → ✅ : ordre des colonnes corrigé. Filtres parenthésés et tri corrects. Fautes dans les messages de commit |
 | N1-Q07 | ✅ | 2 | 0 | ❌ → ✅ : alias corrigé en `ratio_charge_poids`, condition `> 0` plus lisible. 2 commits de correction pour une seule faute (à regrouper) |
 | N1-Q08 | ✅ | 2 | 0 | 🟡 → ✅ : bornes du `WHERE` écrites avec fuseau explicite, colonne non transformée, résultat indépendant du fuseau de session (vérifié en UTC et Los Angeles). Bonne compréhension des fuseaux après plusieurs questions |
-| N1-Q09 | ⬜ | 0 | 0 | |
+| N1-Q09 | ✅ | 1 | 0 | Correct du 1er coup (24 missions) : `IS NULL` bien utilisé (et non `= NULL`), tri par code. Table non qualifiée (`missions` au lieu de `ops.missions`) : fonctionne grâce au `search_path` par défaut, qualifier reste plus robuste. Fautes dans les messages de commit |
 | N1-Q10 | ⬜ | 0 | 0 | |
 | N1-Q11 (défi) | ⬜ | 0 | 1 | |
 | N1-Q12 (bonus) | ⬜ | 0 | 1 | |
@@ -88,3 +88,4 @@
 | 2026-12-05 | réponse N1-Q07 : ✅ (tentative 2) |
 | 2026-12-05 | réponse N1-Q08 : 🟡 (tentative 1) |
 | 2026-12-05 | réponse N1-Q08 : ✅ après refactor (tentative 2) |
+| 2026-12-05 | réponse N1-Q09 : ✅ (tentative 1) |
