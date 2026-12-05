@@ -9,7 +9,7 @@
 |---|---|
 | **Niveau en cours** | 1 — Les bases du `SELECT` |
 | **Niveaux terminés** | 0 / 10 |
-| **Questions validées** | 10 |
+| **Questions validées** | 11 |
 | **Indices utilisés** | 2 |
 | **Solutions demandées** | 0 |
 | **Hygiène Git** | — (pas encore évaluée) |
@@ -43,7 +43,7 @@
 | N1-Q08 | ✅ | 2 | 0 | 🟡 → ✅ : bornes du `WHERE` écrites avec fuseau explicite, colonne non transformée, résultat indépendant du fuseau de session (vérifié en UTC et Los Angeles). Bonne compréhension des fuseaux après plusieurs questions |
 | N1-Q09 | ✅ | 1 | 0 | Correct du 1er coup (24 missions) : `IS NULL` bien utilisé (et non `= NULL`), tri par code. Table non qualifiée (`missions` au lieu de `ops.missions`) : fonctionne grâce au `search_path` par défaut, qualifier reste plus robuste. Fautes dans les messages de commit |
 | N1-Q10 | ✅ | 2 | 0 | ❌ → ✅ : départage par `serial_number` ajouté. `CASE` et filtre annuel corrects. Table non qualifiée (`drones`, fonctionne via `search_path`). Référence de commit initiale inversée (`q1-n10`) |
-| N1-Q11 (défi) | ❌ | 1 | 1 | Piège du `NULL` bien identifié (`OR nickname IS NULL`), mais ordre des colonnes inversé (`serial_number, drone_id` au lieu de `drone_id, serial_number`) : 4e écart sur les colonnes imposées. Commentaires de debug laissés dans le fichier ; en-tête sans le `:` de la convention |
+| N1-Q11 (défi) | 🟡 | 2 | 1 | ❌ → 🟡 : ordre des colonnes corrigé, `trim` inutile retiré, piège du `NULL` maîtrisé (416 lignes). À améliorer : requête de debug commentée toujours dans le fichier, en-tête sans `:`, table non qualifiée |
 | N1-Q12 (bonus) | ⬜ | 0 | 1 | |
 
 **Bilan du niveau** : —
@@ -60,6 +60,7 @@
 - Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
 - `DISTINCT` n'est pas une fonction : pas de parenthèses autour de la colonne
 - Git : format de référence `n1-q05` (pas `n1:05`) ; relire l'orthographe des messages
+- Hygiène des fichiers de réponse : pas de code commenté / debug, en-tête `-- N1-Qnn : titre`, tables qualifiées par leur schéma
 - Git : nom de fichier `qNN.sql` à vérifier avant commit ; messages de commit soignés (espaces, orthographe)
 - Git : historique brouillon (revert inutile, HEAD détaché, messages `suite`, guillemet dans un message de commit)
 
@@ -92,3 +93,4 @@
 | 2026-12-05 | réponse N1-Q10 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q10 : ✅ (tentative 2) |
 | 2026-12-05 | réponse N1-Q11 : ❌ (tentative 1) |
+| 2026-12-05 | réponse N1-Q11 : 🟡 (tentative 2) |
