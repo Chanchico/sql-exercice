@@ -38,7 +38,7 @@
 | N1-Q03 | ✅ | 1 | 0 | Correct du 1er coup : `IS NULL` écarté (2 prix NULL sur 23 modèles, piège évité avec `DESC`), tri secondaire déterministe. Fichier d'abord nommé `q.03.sql` (corrigé en `q03.sql`) ; message de commit initial avec double espace et faute d'accord |
 | N1-Q04 | ✅ | 2 | 0 | 🟡 → ✅ : retouche après remarques (parenthèses et `IS NOT NULL` retirés). Original : Résultat correct du 1er coup. `DISTINCT (country_code)` : les parenthèses laissent croire que DISTINCT est une fonction (il porte sur toute la ligne du `SELECT`). Message de commit avec fautes (`list`, `un moins`) |
 | N1-Q05 | ✅ | 2 | 0 | ❌ → ✅ : colonne `city` ajoutée. Filtre, tri déterministe et lisibilité corrects. Commits : fautes (`colone`), référence `n1:05` mal formée |
-| N1-Q06 | ⬜ | 0 | 0 | |
+| N1-Q06 | ❌ | 1 | 0 | Filtres (`LIKE`, `AND`/`OR` parenthésés) et tri corrects, mais ordre des colonnes inversé (`last_name, first_name` au lieu de `first_name, last_name`). 2e fois que les colonnes de l'énoncé ne sont pas respectées |
 | N1-Q07 | ⬜ | 0 | 0 | |
 | N1-Q08 | ⬜ | 0 | 0 | |
 | N1-Q09 | ⬜ | 0 | 0 | |
@@ -54,7 +54,7 @@
 
 ## À retravailler
 
-- Respecter exactement la liste des colonnes demandées (N1-Q05 : `city` oubliée)
+- Respecter exactement la liste des colonnes demandées, ordre compris (N1-Q05 : `city` oubliée ; N1-Q06 : ordre inversé)
 - Lire l'énoncé en entier : repérer chaque critère (et/ou) avant d'écrire le `WHERE`
 - Git : référence de question dans les messages de commit (`n2-q02` au lieu de `n1-q02`, `n1-q03` pour un fix de Q01)
 - Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
@@ -82,3 +82,4 @@
 | 2026-12-05 | réponse N1-Q04 : ✅ après correction de style (tentative 2) |
 | 2026-12-05 | réponse N1-Q05 : ❌ (tentative 1) |
 | 2026-12-05 | réponse N1-Q05 : ✅ (tentative 2) |
+| 2026-12-05 | réponse N1-Q06 : ❌ (tentative 1) |
