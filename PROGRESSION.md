@@ -9,7 +9,7 @@
 |---|---|
 | **Niveau en cours** | 1 — Les bases du `SELECT` |
 | **Niveaux terminés** | 0 / 10 |
-| **Questions validées** | 4 |
+| **Questions validées** | 5 |
 | **Indices utilisés** | 2 |
 | **Solutions demandées** | 0 |
 | **Hygiène Git** | — (pas encore évaluée) |
@@ -37,7 +37,7 @@
 | N1-Q02 | ✅ | 2 | 0 | ❌ → ✅ : critère VTOL ajouté (lecture incomplète de l'énoncé au 1er essai). Tri secondaire correct |
 | N1-Q03 | ✅ | 1 | 0 | Correct du 1er coup : `IS NULL` écarté (2 prix NULL sur 23 modèles, piège évité avec `DESC`), tri secondaire déterministe. Fichier d'abord nommé `q.03.sql` (corrigé en `q03.sql`) ; message de commit initial avec double espace et faute d'accord |
 | N1-Q04 | ✅ | 2 | 0 | 🟡 → ✅ : retouche après remarques (parenthèses et `IS NOT NULL` retirés). Original : Résultat correct du 1er coup. `DISTINCT (country_code)` : les parenthèses laissent croire que DISTINCT est une fonction (il porte sur toute la ligne du `SELECT`). Message de commit avec fautes (`list`, `un moins`) |
-| N1-Q05 | ❌ | 1 | 0 | Filtre et tri corrects, mais colonne `city` oubliée (colonnes de l'énoncé non respectées) |
+| N1-Q05 | ✅ | 2 | 0 | ❌ → ✅ : colonne `city` ajoutée. Filtre, tri déterministe et lisibilité corrects. Commits : fautes (`colone`), référence `n1:05` mal formée |
 | N1-Q06 | ⬜ | 0 | 0 | |
 | N1-Q07 | ⬜ | 0 | 0 | |
 | N1-Q08 | ⬜ | 0 | 0 | |
@@ -59,6 +59,7 @@
 - Git : référence de question dans les messages de commit (`n2-q02` au lieu de `n1-q02`, `n1-q03` pour un fix de Q01)
 - Relire l'énoncé : tri (`ORDER BY`) demandé explicitement
 - `DISTINCT` n'est pas une fonction : pas de parenthèses autour de la colonne
+- Git : format de référence `n1-q05` (pas `n1:05`) ; relire l'orthographe des messages
 - Git : nom de fichier `qNN.sql` à vérifier avant commit ; messages de commit soignés (espaces, orthographe)
 - Git : historique brouillon (revert inutile, HEAD détaché, messages `suite`, guillemet dans un message de commit)
 
@@ -80,3 +81,4 @@
 | 2026-12-05 | réponse N1-Q04 : 🟡 (tentative 1) |
 | 2026-12-05 | réponse N1-Q04 : ✅ après correction de style (tentative 2) |
 | 2026-12-05 | réponse N1-Q05 : ❌ (tentative 1) |
+| 2026-12-05 | réponse N1-Q05 : ✅ (tentative 2) |
