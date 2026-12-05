@@ -1,4 +1,4 @@
--- N1-Q08 : Vols du 13 avril 2026 dans l'ordre chronologique, ainsi que les durée de vols
+-- N1-Q08 : Vols du 13 avril 2026 dans l'ordre chronologique, ainsi que les durées de vols
 SELECT
     flight_id,
     drone_id,
@@ -13,4 +13,3 @@ WHERE
 ORDER BY
     takeoff_at ASC,
     drone_id ASC;
-
