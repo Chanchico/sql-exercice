@@ -1,4 +1,4 @@
--- N1-Q05 : Bases encore ouvertes et ouverte avant le 1er janvier 2019 de la plus ancienne à la plus récente
+-- N1-Q05 : Bases encore ouvertes et ouvertes avant le 1er janvier 2019 de la plus ancienne à la plus récente
 SELECT
     name,
     city,
