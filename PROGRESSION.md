@@ -9,7 +9,7 @@
 |---|---|
 | **Niveau en cours** | 1 — Les bases du `SELECT` |
 | **Niveaux terminés** | 0 / 10 |
-| **Questions validées** | 11 |
+| **Questions validées** | 12 |
 | **Indices utilisés** | 3 |
 | **Solutions demandées** | 0 |
 | **Hygiène Git** | — (pas encore évaluée) |
@@ -44,7 +44,7 @@
 | N1-Q09 | ✅ | 1 | 0 | Correct du 1er coup (24 missions) : `IS NULL` bien utilisé (et non `= NULL`), tri par code. Table non qualifiée (`missions` au lieu de `ops.missions`) : fonctionne grâce au `search_path` par défaut, qualifier reste plus robuste. Fautes dans les messages de commit |
 | N1-Q10 | ✅ | 2 | 0 | ❌ → ✅ : départage par `serial_number` ajouté. `CASE` et filtre annuel corrects. Table non qualifiée (`drones`, fonctionne via `search_path`). Référence de commit initiale inversée (`q1-n10`) |
 | N1-Q11 (défi) | ✅ | 2 | 1 | ❌ → 🟡 → ✅ : ordre des colonnes corrigé, `trim` inutile retiré, commentaires de debug supprimés, table qualifiée `fleet.drones`. Piège du `NULL` maîtrisé (416 lignes). Détail : en-tête `N1-Q11:` sans espace avant les deux-points |
-| N1-Q12 (bonus) | ⬜ | 0 | 2 | |
+| N1-Q12 (bonus) | 🟡 | 1 | 2 | Tri sémantique correct (découpage de la version en 3 entiers, 9 lignes), `JOIN` sur le nom du modèle au lieu du `model_id` en dur (variante valable). À améliorer : en-tête qui dit « la plus ancienne » alors que le tri est du plus récent, `:` manquant, commentaire personnel et espaces en fin de fichier. Référence de commit `n1-12` mal formée |
 
 **Bilan du niveau** : —
 
@@ -96,3 +96,4 @@
 | 2026-12-05 | réponse N1-Q11 : 🟡 (tentative 2) |
 | 2026-12-05 | réponse N1-Q11 : ✅ après refactor (tentative 2) |
 | 2026-12-05 | indice N1-Q12 2/3 |
+| 2026-12-05 | réponse N1-Q12 : 🟡 (tentative 1) |
