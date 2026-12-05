@@ -1,5 +1,4 @@
--- N1-Q12 Version des firmware d'un modèle, en partant de la version la plus ancienne
--- Je me suis permi de faire un JOIN puisque ça m'a forcé de réapprendre à en faire 
+-- N1-Q12 : Version des firmware d'un modèle, en partant de la version la plus rérente
 SELECT
     version,
     released_at
@@ -12,4 +11,3 @@ ORDER BY
     (string_to_array(version, '.')) [1]::int DESC,
     (string_to_array(version, '.')) [2]::int DESC,
     (string_to_array(version, '.')) [3]::int DESC;
-    
