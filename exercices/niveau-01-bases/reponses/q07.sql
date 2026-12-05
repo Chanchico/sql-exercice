@@ -11,4 +11,4 @@ WHERE
     AND weight_kg <= 10
     AND max_payload_kg / weight_kg > 0
 ORDER BY
-    ratio_charge_poid DESC, name ASC;
+    ratio_charge_poids DESC, name ASC;
