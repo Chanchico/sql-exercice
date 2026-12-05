@@ -36,7 +36,7 @@
 | N1-Q01 | ✅ | 3 | 0 | ❌ → 🟡 → ✅ : tri ajouté puis critère secondaire (nom) pour un résultat déterministe. Le fix a été commité sous la mauvaise référence (n1-q03) |
 | N1-Q02 | ✅ | 2 | 0 | ❌ → ✅ : critère VTOL ajouté (lecture incomplète de l'énoncé au 1er essai). Tri secondaire correct |
 | N1-Q03 | ✅ | 1 | 0 | Correct du 1er coup : `IS NULL` écarté (2 prix NULL sur 23 modèles, piège évité avec `DESC`), tri secondaire déterministe. Fichier d'abord nommé `q.03.sql` (corrigé en `q03.sql`) ; message de commit initial avec double espace et faute d'accord |
-| N1-Q04 | 🟡 | 1 | 0 | Résultat correct du 1er coup. `DISTINCT (country_code)` : les parenthèses laissent croire que DISTINCT est une fonction (il porte sur toute la ligne du `SELECT`). Message de commit avec fautes (`list`, `un moins`) |
+| N1-Q04 | ✅ | 2 | 0 | 🟡 → ✅ : retouche après remarques (parenthèses et `IS NOT NULL` retirés). Original : Résultat correct du 1er coup. `DISTINCT (country_code)` : les parenthèses laissent croire que DISTINCT est une fonction (il porte sur toute la ligne du `SELECT`). Message de commit avec fautes (`list`, `un moins`) |
 | N1-Q05 | ⬜ | 0 | 0 | |
 | N1-Q06 | ⬜ | 0 | 0 | |
 | N1-Q07 | ⬜ | 0 | 0 | |
@@ -77,3 +77,4 @@
 | 2026-12-05 | réponse N1-Q03 : refusée (fichier `q.03.sql` mal nommé, pas de tentative) |
 | 2026-12-05 | réponse N1-Q03 : ✅ (tentative 1) |
 | 2026-12-05 | réponse N1-Q04 : 🟡 (tentative 1) |
+| 2026-12-05 | réponse N1-Q04 : ✅ après correction de style (tentative 2) |
