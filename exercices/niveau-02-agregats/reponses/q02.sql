@@ -1,4 +1,4 @@
--- N2-Q02 : Compte le nombre de drone par status, trier dans l'ordre décroissant
+-- N2-Q02 : nombre de drones par status, trier dans l'ordre décroissant, puis dans l'ordre alphabétique en cas d'égalité
 SELECT
     status,
     COUNT(*) AS nb_drones
@@ -7,4 +7,5 @@ FROM
 GROUP BY
     status
 ORDER BY
-    nb_drones DESC
+    nb_drones DESC,
+    status ASC;
