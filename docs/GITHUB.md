@@ -6,58 +6,69 @@ et je ne le corrigerai pas.
 
 ## Règles
 
-1. **On ne commite jamais sur `main`.** `main` ne reçoit que des pull requests de niveaux terminés.
-2. **Une branche par niveau** : `niveau-01`, `niveau-02`, … créée depuis un `main` à jour.
-3. **Un fichier par question** : `exercices/niveau-01-bases/reponses/q03.sql` (numéro sur deux chiffres).
-4. **Un commit par question**, poussé tout de suite. Si je réponds ❌, tu corriges avec un **nouveau** commit
-   (pas de `--amend` ni de `push --force` sur ce qui est déjà poussé).
+1. **On ne commite jamais sur `main`.** `main` ne reçoit que des pull requests, avec une CI verte
+   (tu mettras en place cette protection dans l'exercice M0-E03).
+2. **Une branche par niveau SQL et une par module** : `niveau-02`, `module-00`, … créées depuis un `main` à jour.
+   Les deux parcours avancent en parallèle : tu as donc souvent deux branches ouvertes, et tu changes de
+   branche avec `git switch` selon ce que tu travailles. Certains exercices demandent une branche
+   d'expérimentation courte (`exp/<sujet>`).
+3. **SQL : un fichier par question** : `exercices/niveau-02-agregats/reponses/q03.sql` (numéro sur deux chiffres).
+   **Code : les chemins sont donnés dans chaque exercice** (dans `modules/MM-<sujet>/`).
+4. **Des commits petits et ciblés**, poussés tout de suite. Si je réponds ❌, tu corriges avec un **nouveau** commit
+   (pas de `--amend` ni de `push --force` sur ce qui est déjà poussé, sauf sur tes branches `exp/*`
+   quand un exercice te l'apprend, et alors avec `--force-with-lease`).
 5. **Messages de commit normalisés** (format « Conventional Commits ») :
 
    | Préfixe | Quand | Exemple |
    |---|---|---|
-   | `feat(n1-q03):` | première réponse à une question | `feat(n1-q03): liste des pays des bases sans doublon` |
-   | `fix(n1-q03):` | correction après un ❌ ou 🟡 | `fix(n1-q03): gestion des surnoms NULL` |
-   | `docs(...):` | documentation, notes | `docs(notes): fiche sur les jointures` |
-   | `chore(...):` | outillage, config | `chore(docker): change le port de pgAdmin` |
+   | `feat(n2-q03):` | première réponse à une question SQL | `feat(n2-q03): prix moyen des modèles et modèles sans prix` |
+   | `feat(m0-e06):` | nouvelle fonctionnalité dans un exercice | `feat(m0-e06): script bash des vols par base` |
+   | `fix(...):` | correction après un ❌ ou 🟡 | `fix(m0-e06): code de sortie 2 si la date est invalide` |
+   | `test(...):` | ajout ou modification de tests | `test(m0-e08): cas des versions invalides` |
+   | `refactor(...):` | réécriture sans changement de comportement | `refactor(n2-q03): alias plus lisibles` |
+   | `ci(...):` | workflows GitHub Actions | `ci(m0-e10): lint et tests Python` |
+   | `docs(...):` | documentation, notes | `docs(m0-e04): explication du conflit` |
+   | `chore(...):` | outillage, config | `chore(m0-e07): ignore le dossier .venv` |
 
-   Le message dit **ce que fait** la requête, pas « réponse q3 » ni « update ».
-6. **Fin de niveau** : pull request `niveau-XX → main`, je la relis, tu merges quand le niveau est validé.
-7. On ne commite **jamais** le fichier `.env` (il est dans `.gitignore`).
+   Le message dit **ce que fait** le changement, pas « réponse q3 », « suite » ni « update ».
+6. **Fin de niveau ou de module** : pull request vers `main`, je la relis, tu merges quand c'est validé.
+7. On ne commite **jamais** de secret : fichier `.env`, clé de compte de service Google Cloud (`*.json`),
+   mot de passe dans le code.
 
 ## Le cycle d'une question
 
 ```bash
-git switch niveau-01
+git switch niveau-02
 ```
 
 ```bash
 git pull
 ```
 
-Écris ta requête dans `exercices/niveau-01-bases/reponses/q03.sql`, en commençant par un en-tête :
+Écris ta requête dans `exercices/niveau-02-agregats/reponses/q03.sql`, en commençant par un en-tête :
 
 ```sql
--- N1-Q03 : les 5 modèles les plus chers
+-- N2-Q03 : prix moyen des modèles
 SELECT ...;
 ```
 
-Teste-la (pgAdmin ou `psql`), puis :
+Teste-la (`psql` ou ton client SQL), puis :
 
 ```bash
-git add exercices/niveau-01-bases/reponses/q03.sql
+git add exercices/niveau-02-agregats/reponses/q03.sql
 ```
 
 ```bash
-git commit -m "feat(n1-q03): les 5 modèles de drones les plus chers"
+git commit -m "feat(n2-q03): prix moyen des modèles et modèles sans prix"
 ```
 
 ```bash
 git push
 ```
 
-Enfin, envoie-moi `réponse: N1-Q03`.
+Passe la checklist (`docs/CHECKLIST.md`), puis envoie-moi `réponse: N2-Q03 (temps passé)`.
 
-## Commencer un niveau
+## Commencer un niveau ou un module
 
 ```bash
 git switch main
@@ -68,16 +79,16 @@ git pull
 ```
 
 ```bash
-git switch -c niveau-01
+git switch -c niveau-02
 ```
 
 ```bash
-git push -u origin niveau-01
+git push -u origin niveau-02
 ```
 
-## Terminer un niveau
+## Terminer un niveau ou un module
 
-Sur GitHub : **Pull requests → New pull request**, base `main` ← compare `niveau-01`.
+Sur GitHub : **Pull requests → New pull request**, base `main` ← compare `niveau-02` (ou `module-00`).
 Le modèle de description se remplit automatiquement : complète-le. Une fois le niveau validé, merge-la,
 puis repars d'un `main` à jour pour le niveau suivant.
 
