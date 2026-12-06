@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 0 h 10 (M0) |
 | **Indices / solutions** | 3 / 0 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -33,7 +33,7 @@
 
 | Exercice | Statut | Tentatives | Indices | Temps | Appréciation |
 |---|---|---|---|---|---|
-| M0-E01 Poste de travail | ⬜ | 0 | 0 | | |
+| M0-E01 Poste de travail | 🟡 | 1 | 0 | 10 min | Critères remplis : 5 sorties de commande, Compose en plugin (`docker compose`, v5), Python 3.12.16 via uv, Debian sous WSL, 24 Go de RAM. À améliorer : dépôt toujours dans `/mnt/c/…` alors que la consigne demande de cloner dans WSL (`~/…`) ; petites fautes (« un machine »). Commit : double espace après les deux-points |
 | M0-E02 Configurer Git | ⬜ | 0 | 0 | | |
 | M0-E03 Protéger `main` | ⬜ | 0 | 0 | | |
 | M0-E04 Conflit | ⬜ | 0 | 0 | | |
@@ -156,3 +156,4 @@ amélioration en fin de niveau.
 | 2026-12-05 | réponse N1-Q12 : ✅ après refactor (tentative 2) |
 | 2026-12-05 | PR niveau-01 mergée dans `main` : niveau 1 terminé (note B) |
 | 2026-12-05 | projet : passage au parcours data engineering (15 h/semaine, phase 2 validée). Publication du module 0 et du niveau SQL 2 |
+| 2026-12-06 | réponse M0-E01 : 🟡 (tentative 1, 10 min) |
