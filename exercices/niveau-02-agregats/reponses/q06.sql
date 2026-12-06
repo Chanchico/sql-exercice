@@ -6,6 +6,8 @@ FROM
     fleet.pilots
 GROUP BY
     organization_id
-HAVING COUNT(organization_id) >= 15
+HAVING
+    COUNT(organization_id) >= 15
 ORDER BY
-    nb_pilotes DESC, organization_id ASC;
+    nb_pilotes DESC,
+    organization_id ASC;
