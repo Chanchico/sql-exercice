@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 0 h 24 (niveau 2) |
 | **Indices / solutions** | 3 / 0 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -67,7 +67,7 @@
 
 | Question | Statut | Tentatives | Indices | Temps | Appréciation |
 |---|---|---|---|---|---|
-| N2-Q01 | ⬜ | 0 | 0 | | |
+| N2-Q01 | ✅ | 1 | 0 | 24 min | Correct (6 437 vols, 6 371 atterris) : `FILTER` bien employé, table qualifiée. Détail : `as` en minuscules alors que les autres mots-clés sont en majuscules. Git : 2 envois `réponse:` refusés avant celui-ci (branche `niveau-2`, fichier `s01.sql`, commit référencé n2-q02 pour du Q01, puis mauvaise référence dans `réponse:`) ; renommage commité en `refactor` au lieu de `chore` |
 | N2-Q02 | ⬜ | 0 | 0 | | |
 | N2-Q03 | ⬜ | 0 | 0 | | |
 | N2-Q04 | ⬜ | 0 | 0 | | |
@@ -156,3 +156,5 @@ amélioration en fin de niveau.
 | 2026-12-05 | réponse N1-Q12 : ✅ après refactor (tentative 2) |
 | 2026-12-05 | PR niveau-01 mergée dans `main` : niveau 1 terminé (note B) |
 | 2026-12-05 | projet : passage au parcours data engineering (15 h/semaine, phase 2 validée). Publication du module 0 et du niveau SQL 2 |
+| 2026-12-06 | réponse N2-Q02 refusée ×2 (rien de poussé pour Q02 : branche `niveau-2`, fichier `s01.sql`, travail de Q01 sous la référence Q02) |
+| 2026-12-06 | réponse N2-Q01 : ✅ (tentative 1, 24 min) |
