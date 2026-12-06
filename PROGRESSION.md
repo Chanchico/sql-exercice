@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 2 h 25 (niveau 2) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 2 h 50 (niveau 2) |
 | **Indices / solutions** | 7 / 1 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -72,7 +72,7 @@
 | N2-Q03 | ✅ | 3 | 0 | 35 min | ❌ ❌ → ✅ : tentative 3, `ROUND(AVG(...), 1)` correct (89.5 / 36.4), `NULL` ignorés. Détail : l'en-tête recopie l'énoncé et cite max avant min alors que les colonnes sont min puis max ; `COUNT(*)` pour le nombre de modèles est correct. Tentative 2 ❌ : arrondi à 1 décimale et `COUNT(colonne)` corrigés, mais `SUM/COUNT` sur des entiers = division entière (89.0 au lieu de 89.5, 36.0 au lieu de 36.4) ; `AVG` n'a pas été testé. Fix commité avec la bonne référence. Tentative 1 : moyenne arrondie à 2 décimales au lieu de 1 (36.44 au lieu de 36.4). `SUM/COUNT(*)` à la place de `AVG` : équivalent ici, mais faux dès qu'il y a des `NULL` (`COUNT(*)` les compte). Colonnes, ordre, alias et tri corrects. Commit : référence `n2-q02` au lieu de `n2-q03`, message qui recopie l'en-tête |
 | N2-Q04 | ✅ | 1 | 0 | 14 min | Correct du 1er coup (24 252.33 ; 2 modèles sans prix) : `AVG` ignore les `NULL`, `COUNT(*) - COUNT(col)` bien employé, table qualifiée, alias et colonnes conformes. Détail : en-tête sans majuscule initiale, pas de saut de ligne final. Commit correct, bonne référence |
 | N2-Q05 | 💡 | 3 | 3 | 32 min | 💡 solution demandée puis requête recommitée proprement (même résultat dans 3 fuseaux, test retiré du fichier, bonne référence). À retravailler : `timestamptz` vs `timestamp`, `date_trunc`, borne de fin exclusive. Tentative 3 : ❌ tentative 3 : fuseau ajouté au `date_trunc` (comptages désormais indépendants du fuseau), mais le `::date` s'applique au `timestamptz` dans le fuseau de session : en UTC ou Los Angeles, `mois` affiche `2024-12-31`, `2025-01-31`… au lieu de `2025-01-01`… Tentative 2 : ❌ `date_trunc(…)::date` trouvé (mois au format date, tri correct), mais le fuseau n'est appliqué qu'au filtre (`AT TIME ZONE 'Europe/Paris'`), pas au `date_trunc` : le résultat change selon le fuseau de session (Los Angeles : 319 au lieu de 315 en janvier). Juste seulement parce que la session est en Paris. Fautes dans le message de commit. Tentative 1 : ❌ `mois` est un numéro (1 à 12) au lieu d'une date au premier jour du mois (`2025-01-01`) ; filtre `EXTRACT(YEAR …)` sur la colonne et regroupement dépendants du fuseau de session (leçon N1-Q08) ; code verbeux (`EXTRACT` sur 3 lignes). Tri et comptage corrects. Commit correct. Poussé par erreur par Claude avec le commit de progression (non poussé par le learner) |
-| N2-Q06 | ⬜ | 0 | 0 | | |
+| N2-Q06 | ✅ | 1 | 0 | 25 min | Correct du 1er coup (4 organisations : 3, 5, 7, 4) : `HAVING` bien employé, tri `DESC` puis identifiant, table qualifiée, alias conformes. Commits : faute `refarctor`, `inclu` pour `inclus`, message « ajout tabulation » peu informatif (2 commits pour une mise en forme : à regrouper) |
 | N2-Q07 | ⬜ | 0 | 0 | | |
 | N2-Q08 | ⬜ | 0 | 0 | | |
 | N2-Q09 | ⬜ | 0 | 0 | | |
@@ -176,3 +176,4 @@ amélioration en fin de niveau.
 | 2026-12-06 | indice N2-Q05 3/3 |
 | 2026-12-06 | solution N2-Q05 demandée (après 3 tentatives ❌ et 3 indices) |
 | 2026-12-06 | réponse N2-Q05 : requête de la solution recommitée proprement, reste 💡 (10 min) |
+| 2026-12-06 | réponse N2-Q06 : ✅ (tentative 1, 25 min) |
