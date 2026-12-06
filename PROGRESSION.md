@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 1 h 04 (niveau 2) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 1 h 24 (niveau 2) |
 | **Indices / solutions** | 4 / 0 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -69,7 +69,7 @@
 |---|---|---|---|---|---|
 | N2-Q01 | ✅ | 1 | 0 | 24 min | Correct (6 437 vols, 6 371 atterris) : `FILTER` bien employé, table qualifiée. Détail : `as` en minuscules alors que les autres mots-clés sont en majuscules. Git : 2 envois `réponse:` refusés avant celui-ci (branche `niveau-2`, fichier `s01.sql`, commit référencé n2-q02 pour du Q01, puis mauvaise référence dans `réponse:`) ; renommage commité en `refactor` au lieu de `chore` |
 | N2-Q02 | ✅ | 4 | 1 | 40 min + ? | 🟡 ×3 → ✅ : tentative 4, tri secondaire `status::text` réellement alphabétique, en-tête cohérent avec le code (piège de l'enum compris). Commit : double espace après les deux-points, espace avant la virgule. Tentative 3 (🟡) : `;` et départage rétablis, requête correcte et déterministe ; reste l'en-tête qui annonce un ordre alphabétique alors que le tri sur l'enum suit l'ordre de déclaration (déjà signalé en tentative 1). Commit tronqué (« ajout d'un ti »). Temps non indiqué. Tentative 2 (🟡) : `DISTINCT` retiré, mais `;` final supprimé et critère de départage retiré, en-tête approximatif (message de commit correct : « suppression du DISTINCT et [de l']ORDER BY », mal lu par Claude au départ). Tentative 1 : Résultat correct (4 statuts, 420 drones), `GROUP BY` compris après l'indice. À améliorer : `DISTINCT` redondant avec le `GROUP BY` ; tri secondaire sur un enum = ordre de déclaration et non alphabétique, contrairement à ce que dit l'en-tête (sans effet ici, pas d'égalité) ; en-tête « ordre croissant » faux (tri décroissant) ; `"status"` entre guillemets à un seul endroit ; pas de saut de ligne final. Commit : espace avant les deux-points, « drone », « status » |
-| N2-Q03 | ⬜ | 0 | 0 | | |
+| N2-Q03 | ❌ | 1 | 0 | 20 min | ❌ tentative 1 : moyenne arrondie à 2 décimales au lieu de 1 (36.44 au lieu de 36.4). `SUM/COUNT(*)` à la place de `AVG` : équivalent ici, mais faux dès qu'il y a des `NULL` (`COUNT(*)` les compte). Colonnes, ordre, alias et tri corrects. Commit : référence `n2-q02` au lieu de `n2-q03`, message qui recopie l'en-tête |
 | N2-Q04 | ⬜ | 0 | 0 | | |
 | N2-Q05 | ⬜ | 0 | 0 | | |
 | N2-Q06 | ⬜ | 0 | 0 | | |
@@ -163,3 +163,4 @@ amélioration en fin de niveau.
 | 2026-12-06 | réponse N2-Q02 : 🟡 (tentative 2, 3 min) |
 | 2026-12-06 | réponse N2-Q02 : 🟡 (tentative 3, temps non indiqué) |
 | 2026-12-06 | réponse N2-Q02 : ✅ (tentative 4, 5 min) |
+| 2026-12-06 | réponse N2-Q03 : ❌ (tentative 1, 20 min) |
