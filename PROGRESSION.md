@@ -68,7 +68,7 @@
 | Question | Statut | Tentatives | Indices | Temps | Appréciation |
 |---|---|---|---|---|---|
 | N2-Q01 | ✅ | 1 | 0 | 24 min | Correct (6 437 vols, 6 371 atterris) : `FILTER` bien employé, table qualifiée. Détail : `as` en minuscules alors que les autres mots-clés sont en majuscules. Git : 2 envois `réponse:` refusés avant celui-ci (branche `niveau-2`, fichier `s01.sql`, commit référencé n2-q02 pour du Q01, puis mauvaise référence dans `réponse:`) ; renommage commité en `refactor` au lieu de `chore` |
-| N2-Q02 | 🟡 | 2 | 1 | 35 min | Tentative 2 (🟡) : `DISTINCT` retiré, mais `;` final supprimé, critère de départage retiré au lieu d'être corrigé (le message de commit annonce pourtant un tri alphabétique sur `status`), en-tête toujours approximatif. Tentative 1 : Résultat correct (4 statuts, 420 drones), `GROUP BY` compris après l'indice. À améliorer : `DISTINCT` redondant avec le `GROUP BY` ; tri secondaire sur un enum = ordre de déclaration et non alphabétique, contrairement à ce que dit l'en-tête (sans effet ici, pas d'égalité) ; en-tête « ordre croissant » faux (tri décroissant) ; `"status"` entre guillemets à un seul endroit ; pas de saut de ligne final. Commit : espace avant les deux-points, « drone », « status » |
+| N2-Q02 | 🟡 | 3 | 1 | 35 min + ? | Tentative 3 (🟡) : `;` et départage rétablis, requête correcte et déterministe ; reste l'en-tête qui annonce un ordre alphabétique alors que le tri sur l'enum suit l'ordre de déclaration (déjà signalé en tentative 1). Commit tronqué (« ajout d'un ti »). Temps non indiqué. Tentative 2 (🟡) : `DISTINCT` retiré, mais `;` final supprimé et critère de départage retiré, en-tête approximatif (message de commit correct : « suppression du DISTINCT et [de l']ORDER BY », mal lu par Claude au départ). Tentative 1 : Résultat correct (4 statuts, 420 drones), `GROUP BY` compris après l'indice. À améliorer : `DISTINCT` redondant avec le `GROUP BY` ; tri secondaire sur un enum = ordre de déclaration et non alphabétique, contrairement à ce que dit l'en-tête (sans effet ici, pas d'égalité) ; en-tête « ordre croissant » faux (tri décroissant) ; `"status"` entre guillemets à un seul endroit ; pas de saut de ligne final. Commit : espace avant les deux-points, « drone », « status » |
 | N2-Q03 | ⬜ | 0 | 0 | | |
 | N2-Q04 | ⬜ | 0 | 0 | | |
 | N2-Q05 | ⬜ | 0 | 0 | | |
@@ -161,3 +161,4 @@ amélioration en fin de niveau.
 | 2026-12-06 | indice N2-Q02 1/3 |
 | 2026-12-06 | réponse N2-Q02 : 🟡 (tentative 1, 32 min) |
 | 2026-12-06 | réponse N2-Q02 : 🟡 (tentative 2, 3 min) |
+| 2026-12-06 | réponse N2-Q02 : 🟡 (tentative 3, temps non indiqué) |
