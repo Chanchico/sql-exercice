@@ -22,3 +22,26 @@ Projet dans `~/…`
 chanchico@chanchico:~/sql-exercice$ ls
 CLAUDE.md  db  docker-compose.yml  docs  exercices  modules  pgadmin  PROGRESSION.md  README.md  scripts
 ```
+
+# Configuration Git
+Résultat commande ` Configuration Git`
+```text
+chanchico@chanchico:~/sql-exercice$ git config --global --list
+user.email=juanfranciscotraversi.com
+user.name=Juan Francisco Traversi
+core.autocrlf=input
+pull.rebase=true
+alias.lg=log --oneline --graph --all --decorate
+init.defaultbranch=main
+```
+Résultat commande `git lg`
+```text
+chanchico@chanchico:~/sql-exercice$ git lg
+* 702f39e (HEAD -> module-00, origin/module-00) docs(progression): M0-E01 validé
+* 2e7dc2c refactor(M0-E01): projet cloné dans ~/..
+* ddc8790 docs(progression): M0-E01 correct, à améliorer
+* fb3791c feat(m0-e01):  environnement setup
+| * 872cb07 (origin/niveau-02) docs(progression): N2-Q06 ✅
+| * ed96259 refarctor(n2-q06): ajout tabulation
+| * ee695e7 feat(n2-q06): organisations de plus de 15 (inclu) pilotes
+```
