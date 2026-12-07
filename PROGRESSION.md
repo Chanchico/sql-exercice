@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 0 h 15 (M0) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 0 h 30 (M0) |
 | **Indices / solutions** | 3 / 0 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -34,7 +34,7 @@
 | Exercice | Statut | Tentatives | Indices | Temps | Appréciation |
 |---|---|---|---|---|---|
 | M0-E01 Poste de travail | ✅ | 2 | 0 | 15 min | 🟡 → ✅ : dépôt recloné dans WSL (`~/sql-exercice`), preuve ajoutée à `ENVIRONNEMENT.md`. Critères remplis : 5 sorties, Compose v2+ (`docker compose`, v5), Python 3.12.16 via uv, Debian sous WSL, 24 Go. Commits : référence en majuscules (`M0-E01`), type `refactor` inadapté (`docs`), double espace ; auteur `Your Name <you@example.com>` (identité Git non configurée, à corriger en M0-E02) |
-| M0-E02 Configurer Git | ⬜ | 0 | 0 | | |
+| M0-E02 Configurer Git | ❌ | 1 | 0 | 15 min | Alias `lg`, `pull.rebase=true` et `init.defaultbranch=main` présents. ❌ : email invalide (sans `@`, commits non rattachés au compte GitHub) ; éditeur (`core.editor`) absent alors que l'énoncé le demande. Commit : référence en majuscules (`M0-E02`), récidive |
 | M0-E03 Protéger `main` | ⬜ | 0 | 0 | | |
 | M0-E04 Conflit | ⬜ | 0 | 0 | | |
 | M0-E05 Rebase | ⬜ | 0 | 0 | | |
@@ -158,3 +158,4 @@ amélioration en fin de niveau.
 | 2026-12-05 | projet : passage au parcours data engineering (15 h/semaine, phase 2 validée). Publication du module 0 et du niveau SQL 2 |
 | 2026-12-06 | réponse M0-E01 : 🟡 (tentative 1, 10 min) |
 | 2026-12-07 | réponse M0-E01 : ✅ (tentative 2, 5 min) |
+| 2026-12-07 | réponse M0-E02 : ❌ (tentative 1, 15 min) |
