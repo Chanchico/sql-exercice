@@ -24,13 +24,13 @@ CLAUDE.md  db  docker-compose.yml  docs  exercices  modules  pgadmin  PROGRESSIO
 ```
 
 # Configuration Git
-Résultat commande ` Configuration Git`
+Résultat commande `git config --global --list`
 ```text
 chanchico@chanchico:~/sql-exercice$ git config --global --list
 user.email=j***@***rsi@Xemail.end
 user.name=*** ***si
 core.autocrlf=input
-core.editor=code
+core.editor=code --wait
 pull.rebase=true
 alias.lg=log --oneline --graph --all --decorate
 init.defaultbranch=main
