@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 0 h 45 (M0) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 0 h 50 (M0) |
 | **Indices / solutions** | 3 / 0 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -34,7 +34,7 @@
 | Exercice | Statut | Tentatives | Indices | Temps | Appréciation |
 |---|---|---|---|---|---|
 | M0-E01 Poste de travail | ✅ | 2 | 0 | 15 min | 🟡 → ✅ : dépôt recloné dans WSL (`~/sql-exercice`), preuve ajoutée à `ENVIRONNEMENT.md`. Critères remplis : 5 sorties, Compose v2+ (`docker compose`, v5), Python 3.12.16 via uv, Debian sous WSL, 24 Go. Commits : référence en majuscules (`M0-E01`), type `refactor` inadapté (`docs`), double espace ; auteur `Your Name <you@example.com>` (identité Git non configurée, à corriger en M0-E02) |
-| M0-E02 Configurer Git | 🟡 | 2 | 0 | 30 min | ❌ → 🟡 : email corrigé (valide, masqué dans le fichier public), `core.editor` ajouté, critères remplis. À améliorer : `core.editor=code` sans `--wait` (Git lira un message vide avec `git commit`/`rebase -i`) ; ligne « Résultat commande ` Configuration Git` » toujours confuse. Commits : référence `M0-E02` en majuscules pour la 3ᵉ fois, « editor » sans accent ; l'ancien commit 18855be garde l'email invalide |
+| M0-E02 Configurer Git | ✅ | 3 | 0 | 35 min | ❌ → 🟡 → ✅ : email valide (masqué dans le fichier public), `core.editor=code --wait`, ligne de commande clarifiée dans `ENVIRONNEMENT.md`. Reste : référence `M0-E02` en majuscules dans 2 commits sur 3 (corrigée au 3ᵉ) ; l'ancien commit 18855be garde l'email invalide ; type `refactor` au lieu de `fix`/`docs` pour le dernier commit |
 | M0-E03 Protéger `main` | ⬜ | 0 | 0 | | |
 | M0-E04 Conflit | ⬜ | 0 | 0 | | |
 | M0-E05 Rebase | ⬜ | 0 | 0 | | |
@@ -160,3 +160,4 @@ amélioration en fin de niveau.
 | 2026-12-07 | réponse M0-E01 : ✅ (tentative 2, 5 min) |
 | 2026-12-07 | réponse M0-E02 : ❌ (tentative 1, 15 min) |
 | 2026-12-07 | réponse M0-E02 : 🟡 (tentative 2, 15 min) |
+| 2026-12-07 | réponse M0-E02 : ✅ (tentative 3, 5 min) |
