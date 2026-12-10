@@ -1,4 +1,4 @@
--- N1-Q07 : 10 drones avec le plus de distance parcourue cumulée en 2026
+-- N1-Q07 : 10 drones avec le plus de distance parcourues cumulée en 2026
 SELECT
     drone_id,
     SUM(distance_km) as distance_totale_km,
