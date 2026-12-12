@@ -75,7 +75,7 @@
 | N2-Q06 | ✅ | 1 | 0 | 25 min | Correct du 1er coup (4 organisations : 3, 5, 7, 4) : `HAVING` bien employé, tri `DESC` puis identifiant, table qualifiée, alias conformes. Commits : faute `refarctor`, `inclu` pour `inclus`, message « ajout tabulation » peu informatif (2 commits pour une mise en forme : à regrouper) |
 | N2-Q07 | ✅ | 2 | 0 | 30 min + 2 min | 🟡 → ❌ → ✅ : tentative 2, `AS` et `COUNT` corrects, en-tête `N2-Q07`, CI verte. Tentative 1 (🟡) : top 10 correct (307 : 1 778,17 km / 16 vols), indépendant du fuseau, bornes à fuseau explicite, tri déterministe. Tentative intermédiaire ❌ (CI rouge) : le remplacement de `as` avait supprimé les espaces (`)ASnb_vols`) ; non relancé en local avant le push. Git : `fix` correct mais `q11.sql` (non évaluée) commité par erreur avec ; non réécrit (pas d'amend sur branche partagée) |
 | N2-Q08 | ✅ | 3 | 0 | 32 min | ❌ ❌ → 🟡 → ✅ : après refactor, `COUNT(*)` et mise en forme propre, résultat inchangé (8.5 pour delivery, 7.0 pour mapping, 4.2 pour search_rescue). Tentatives 1–2 ❌ : alias collés au `AS` (`asnb_missions`…), pourcentage resté entier, tri sur enum. Commits : messages tronqués ou à deux sujets, faute (« tout les lignes ») |
-| N2-Q09 | 🟡 | 1 | 0 | 30 min | Correct (13 lignes ; crash/critical 385 483,27 en tête), `HAVING SUM(...) > 10000` bien employé, tri complet et déterministe, CI verte. À améliorer : le `CASE` sur `severity` est inutile, l'enum `severity_level` est déjà déclaré dans l'ordre low → critical (`ORDER BY severity` suffit) ; `ASC` redondant ; en-tête vague (« Type d'incidents… »). Commits : fautes (« incidant »), un `fix(n2-q9)` à la référence mal formée (`q9` au lieu de `q09`) |
+| N2-Q09 | ✅ | 1 | 0 | 35 min | 🟡 → ✅ : après refactor, `CASE` supprimé (tri direct sur l'enum `severity_level`), `ASC` retiré, résultat identique (13 lignes, crash/critical 385 483,27 en tête). `HAVING` et tri complet corrects. Détail : en-tête encore maladroit (fautes : « chaques », « couplé ») ; commits : fautes (« incidant », « inutil »), un `fix(n2-q9)` à la référence mal formée |
 | N2-Q10 | ⬜ | 0 | 0 | | |
 | N2-Q11 (défi) | ⬜ | 0 | 0 | | |
 | N2-Q12 (bonus) | ⬜ | 0 | 0 | | |
@@ -185,3 +185,4 @@ amélioration en fin de niveau.
 | 2026-12-12 | réponse N2-Q08 : 🟡 (tentative 3, 5 min) |
 | 2026-12-12 | réponse N2-Q08 : ✅ après refactor (2 min) |
 | 2026-12-12 | réponse N2-Q09 : 🟡 (tentative 1, 30 min) |
+| 2026-12-12 | réponse N2-Q09 : ✅ après refactor (5 min) |
