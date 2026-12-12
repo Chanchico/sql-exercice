@@ -4,18 +4,19 @@ Lors d'une résolution de conflit d'un pull request, Git montre les parties du c
 # `git lg` autour du merge
 ```text
 chanchico@chanchico:~/sql-exercice$ git lg
-* 1ae9b75 (HEAD -> module-00, origin/module-00) fit(M0-E04): l3 status changé
-| * 4511d45 (origin/exp/conflit, exp/conflit) fit(M0-E04): liste de drone 1 2 3 4 5, la vrai comme la consigne, prouter
+* 1dc1958 (HEAD -> module-00, origin/module-00) fix(M0-E04): perdu
+* 2da4ccd fix(M0-E04): retrouvé mais retiré
+| * 79c8a35 (origin/exp/conflit, exp/conflit) fix(M0-E04): perdu
 |/  
+* c2a20a8 docs(progression): M0-E04 toujours incorrect
+* 6267fed fix(M0-E04): correction
+* 1ae9b75 fit(M0-E04): l3 status changé
 * e1b2d07 fit(M0-E04): liste de drone 1 2 3 4 5, la vrai comme la consigne
 * e01cfbd docs(progression): M0-E04 incorrect
 * fb76f83 feat(m0-e04): explication de résolution d'un conflit dans Git
 *   d273fb6 Merge pull request #4 from Chanchico/revert-3-exp/conflit
 |\  
-| * 9fc7eb3 Revert "Exp/conflit"
-|/  
-*   268f3c7 Merge pull request #3 from Chanchico/exp/conflit
-|\  
+:
 ```
 # Explication choix
-J'ai choisi le code de la branch `Module-00` parce que le status est référencé dans la base de données.
+J'ai choisi le code de la branch ` exp/conflit` parce que le drone est vraiment perdu 
