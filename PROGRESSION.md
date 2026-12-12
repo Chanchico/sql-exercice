@@ -13,7 +13,7 @@
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
 | **Heures déclarées** | ≈ 9–10 h (niveau 1) · 2 h 15 (M0) |
-| **Indices / solutions** | 4 / 0 |
+| **Indices / solutions** | 4 / 1 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
 
@@ -36,7 +36,7 @@
 | M0-E01 Poste de travail | ✅ | 2 | 0 | 15 min | 🟡 → ✅ : dépôt recloné dans WSL (`~/sql-exercice`), preuve ajoutée à `ENVIRONNEMENT.md`. Critères remplis : 5 sorties, Compose v2+ (`docker compose`, v5), Python 3.12.16 via uv, Debian sous WSL, 24 Go. Commits : référence en majuscules (`M0-E01`), type `refactor` inadapté (`docs`), double espace ; auteur `Your Name <you@example.com>` (identité Git non configurée, à corriger en M0-E02) |
 | M0-E02 Configurer Git | ✅ | 3 | 0 | 35 min | ❌ → 🟡 → ✅ : email valide (masqué dans le fichier public), `core.editor=code --wait`, ligne de commande clarifiée dans `ENVIRONNEMENT.md`. Reste : référence `M0-E02` en majuscules dans 2 commits sur 3 (corrigée au 3ᵉ) ; l'ancien commit 18855be garde l'email invalide ; type `refactor` au lieu de `fix`/`docs` pour le dernier commit |
 | M0-E03 Protéger `main` | ✅ | 4 | 0 | 30 min | ❌ ❌ → 🟡 → ✅ : statut `rejouer` (GitHub Actions) exigé, PR obligatoire, pas de push forcé ni de suppression, aucun contournement (admin inclus), nom du ruleset corrigé (« Main Protection »). Les 2 premiers ❌ venaient d'une modification non enregistrée. Commit initial `feat(m0-E03): proctection…` (casse, faute, type) |
-| M0-E04 Conflit | ❌ | 3 | 1 | 55 min | ❌ ❌ ❌ : toujours **aucun commit de merge** dans `module-00` (historique linéaire, la ligne 3 a été retapée à la main : `retired` → `lost`) ; `exp/conflit` jamais fusionnée, capture `git lg` avec la branche encore à côté et le pager (`:`) visible. `CONFLIT.md` : texte inchangé, le choix cite une branche qui n'a pas été fusionnée. Commits : `fit(…)`, références en majuscules, messages peu clairs (« perdu », « retrouvé mais retiré »). **Rectification (bug du 12/12)** : le merge avait bien été fait en local (reflog : commit de merge présent), mais un `git pull` avec `pull.rebase=true` l'a aplati avant le push ; commits de progression de Claude poussés sur `module-00` à l'origine de la divergence. Reste à repousser un vrai commit de merge |
+| M0-E04 Conflit | 💡 | 3 | 1 | 55 min | ❌ ❌ ❌ : toujours **aucun commit de merge** dans `module-00` (historique linéaire, la ligne 3 a été retapée à la main : `retired` → `lost`) ; `exp/conflit` jamais fusionnée, capture `git lg` avec la branche encore à côté et le pager (`:`) visible. `CONFLIT.md` : texte inchangé, le choix cite une branche qui n'a pas été fusionnée. Commits : `fit(…)`, références en majuscules, messages peu clairs (« perdu », « retrouvé mais retiré »). **Rectification (bug du 12/12)** : le merge avait bien été fait en local (reflog : commit de merge présent), mais un `git pull` avec `pull.rebase=true` l'a aplati avant le push ; commits de progression de Claude poussés sur `module-00` à l'origine de la divergence. Reste à repousser un vrai commit de merge |
 | M0-E05 Rebase | ⬜ | 0 | 0 | | |
 | M0-E06 Script bash | ⬜ | 0 | 0 | | |
 | M0-E07 Projet uv | ⬜ | 0 | 0 | | |
@@ -171,3 +171,4 @@ amélioration en fin de niveau.
 | 2026-12-12 | réponse M0-E04 : ❌ (tentative 3, 10 min ; le message « 20min » précédent a été interrompu, non traité) |
 | 2026-12-12 | bug M0-E04 : confirmé, `pull.rebase=true` + `git pull` aplatit le merge local ; avertissement ajouté à l'énoncé |
 | 2026-12-12 | indice M0-E04 1/3 |
+| 2026-12-12 | solution M0-E04 (demandée) |
