@@ -2,8 +2,8 @@
 SELECT
     category,
     severity,
-    COUNT(*) as nb_incidents,
-    SUM(damage_eur) as degats_total
+    COUNT(*) AS nb_incidents,
+    SUM(damage_eur) AS degats_total
 FROM
     ops.incidents
 GROUP BY
