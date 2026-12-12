@@ -1,7 +1,7 @@
 -- N2-Q10 : statistique sur les niveaux alertes.  
 SELECT
     level,
-    COUNT(*)ASnb_alertes,
+    COUNT(*) AS nb_alertes,
     COUNT(*) FILTER (
         WHERE
             acknowledged_at IS NULL
