@@ -14,4 +14,9 @@ HAVING
 ORDER BY
     degats_total DESC,
     category ASC,
-    severity ASC;
+    CASE severity
+        WHEN 'low' THEN 1
+        WHEN 'medium' THEN 2
+        WHEN 'high' THEN 3
+        WHEN 'critical' THEN 4
+    END;
