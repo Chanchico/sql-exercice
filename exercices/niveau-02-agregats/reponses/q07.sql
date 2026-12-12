@@ -1,8 +1,8 @@
--- N1-Q07 : 10 drones avec le plus de distance parcourues cumulée en 2026
+-- N2-Q07 : 10 drones avec le plus de distance parcourue cumulée en 2026
 SELECT
     drone_id,
     SUM(distance_km)ASdistance_totale_km,
-    Count(*)ASnb_vols
+    COUNT(*)ASnb_vols
 FROM
     ops.flights
 WHERE takeoff_at >= '2026-01-01 00:00:00 Europe/Paris'
