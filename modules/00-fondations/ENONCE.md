@@ -84,6 +84,11 @@ Critères d'acceptation
 - [ ] Aucun marqueur de conflit ne reste dans le fichier.
 - [ ] `CONFLIT.md` répond aux trois points.
 
+> ⚠️ **Piège de M0-E04** : avec `pull.rebase=true` (réglé en M0-E02), un `git pull` **rejoue tes commits locaux
+> un par un et supprime les commits de merge**. Fais ton `git pull` **avant** de créer `exp/conflit`, puis
+> enchaîne conflit → merge → `git push` **sans aucun `git pull` entre le merge et le push**. Si le push est refusé
+> parce que `origin/module-00` a avancé, ne fais pas `git pull` : demande-toi pourquoi (un `indice:` est possible).
+
 ### M0-E05 — Un historique propre avec rebase (≈ 2 h)
 
 1. Crée `exp/rebase` depuis `module-00`. Ajoute `modules/00-fondations/git/REBASE.md` en **trois** commits
