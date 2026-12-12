@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 1 h 20 (M0) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 1 h 50 (M0) |
 | **Indices / solutions** | 3 / 0 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -36,7 +36,7 @@
 | M0-E01 Poste de travail | ✅ | 2 | 0 | 15 min | 🟡 → ✅ : dépôt recloné dans WSL (`~/sql-exercice`), preuve ajoutée à `ENVIRONNEMENT.md`. Critères remplis : 5 sorties, Compose v2+ (`docker compose`, v5), Python 3.12.16 via uv, Debian sous WSL, 24 Go. Commits : référence en majuscules (`M0-E01`), type `refactor` inadapté (`docs`), double espace ; auteur `Your Name <you@example.com>` (identité Git non configurée, à corriger en M0-E02) |
 | M0-E02 Configurer Git | ✅ | 3 | 0 | 35 min | ❌ → 🟡 → ✅ : email valide (masqué dans le fichier public), `core.editor=code --wait`, ligne de commande clarifiée dans `ENVIRONNEMENT.md`. Reste : référence `M0-E02` en majuscules dans 2 commits sur 3 (corrigée au 3ᵉ) ; l'ancien commit 18855be garde l'email invalide ; type `refactor` au lieu de `fix`/`docs` pour le dernier commit |
 | M0-E03 Protéger `main` | ✅ | 4 | 0 | 30 min | ❌ ❌ → 🟡 → ✅ : statut `rejouer` (GitHub Actions) exigé, PR obligatoire, pas de push forcé ni de suppression, aucun contournement (admin inclus), nom du ruleset corrigé (« Main Protection »). Les 2 premiers ❌ venaient d'une modification non enregistrée. Commit initial `feat(m0-E03): proctection…` (casse, faute, type) |
-| M0-E04 Conflit | ⬜ | 0 | 0 | | |
+| M0-E04 Conflit | ❌ | 1 | 0 | 30 min | ❌ : `flotte.txt` réécrit en entier (pas 5 lignes `série;statut`, conflit sur tout le fichier et pas sur la 3ᵉ ligne) ; merge fait dans le mauvais sens (`module-00` fusionné dans `exp/conflit`, résolution identique à un parent) puis via une PR GitHub, sans commit de merge sur `module-00` qui touche le fichier ; PR de revert qui annule l'exp ; `exp/conflit` non supprimée. `CONFLIT.md` : choix et justification manquants, capture `git lg` tronquée (pager `:`), explication des marqueurs approximative. Commits : `fit(…)`, casse de la référence, messages peu informatifs |
 | M0-E05 Rebase | ⬜ | 0 | 0 | | |
 | M0-E06 Script bash | ⬜ | 0 | 0 | | |
 | M0-E07 Projet uv | ⬜ | 0 | 0 | | |
@@ -166,3 +166,4 @@ amélioration en fin de niveau.
 | 2026-12-12 | réponse M0-E03 : 🟡 (tentative 3, 5 min) |
 | 2026-12-12 | bug M0-E03 : consigne ambiguë sur la preuve du push refusé, énoncé précisé, remarque retirée |
 | 2026-12-12 | réponse M0-E03 : ✅ (tentative 4, 5 min) |
+| 2026-12-12 | réponse M0-E04 : ❌ (tentative 1, 30 min) |
