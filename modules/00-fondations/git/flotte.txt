@@ -1,7 +1,7 @@
-| Model id | Manufacturer id | Name               | Category   | Release date | Weight kg | Max payload kg | Max flight time min | Max speed kmh | Price eur | Specs                                                                                                           |
-| :------- | :-------------- | :----------------- | :--------- | :----------- | :-------- | :------------- | :------------------ | :------------ | :-------- | :-------------------------------------------------------------------------------------------------------------- |
-| 1        | 1               | Mini 4 Pro         | multirotor | 2023-09-25   | 0.25      | 0              | 34                  | 57            | 799       | {"camera":{"sensor":"1/1.3\"","resolution":"4K"},"rotors":4,"sensors":["gps","imu","vision"]}                   |
-| 2        | 1               | Mavic 3 Enterprise | multirotor | 2022-09-27   | 0.92      | 0.2            | 45                  | 75            | 3800      | {"camera":{"zoom":56,"resolution":"20MP"},"rotors":4,"sensors":["gps","imu","vision","rtk"],"rtk_module":true}  |
-| 3        | 1               | Mavic 3 Thermal    | multirotor | 2022-09-27   | 0.92      | 0.2            | 45                  | 75            | 5900      | {"camera":{"zoom":56,"thermal":true,"resolution":"48MP"},"rotors":4,"sensors":["gps","imu","vision","thermal"]} |
-| 4        | 1               | Matrice 300 RTK    | multirotor | 2020-05-07   | 6.3       | 2.7            | 55                  | 82            | 11000     | {"camera":{"thermal":true},"rotors":4,"sensors":["gps","imu","rtk","thermal","lidar"],"ip_rating":"IP45"}       |
-| 5        | 1               | Matrice 350 RTK    | multirotor | 2023-05-16   | 6.47      | 2.7            | 55                  | 83            | 12500     | {"camera":{"thermal":true},"rotors":4,"sensors":["gps","imu","rtk","thermal"],"ip_rating":"IP55"}               |
+|| Drone id | Serial number | Model id | Base id | Nickname   | Acquired on | Status  | Retired on | Current firmware id |
+| :------- | :------------ | :------- | :------ | :--------- | :---------- | :------ | :--------- | :------------------ |
+| 1        | DJI-22-00001  | 4        | 19      | null       | 2022-01-06  | active  | null       | 27                  |
+| 2        | QUA-23-00002  | 15       | 20      | Colibri 5  | 2023-08-10  | retired | 2024-09-02 | 90                  |
+| 3        | FLY-25-00003  | 22       | 6       | null       | 2025-10-14  | active  | null       | 134                 |
+| 4        | FLY-22-00004  | 22       | 26      | null       | 2022-11-15  | active  | null       | 134                 |
+| 5        | QUA-25-00005  | 16       | 3       | Albatros 4 | 2025-04-21  | active  | null       | 98                  |
