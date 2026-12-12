@@ -64,7 +64,7 @@ Livrable : rien dans le dépôt, je vérifie la configuration via l'API GitHub. 
 dans `ENVIRONNEMENT.md` : « main protégée le JJ/MM ».
 
 Critères d'acceptation
-- [ ] Un `git push origin main` direct est refusé (essaie-le avec un commit vide **sur une copie locale jetable** de `main`, puis supprime ce commit local).
+- [ ] Un `git push origin main` direct est refusé (essaie-le avec un commit vide **sur une copie locale jetable** de `main`, puis supprime ce commit local). Ce test est pour toi : rien à livrer, je le déduis de la configuration lue via l'API.
 - [ ] La règle exige le statut `rejouer` et ne peut pas être contournée par l'administrateur.
 
 ### M0-E04 — Provoquer et résoudre un conflit (≈ 1 h 30)
