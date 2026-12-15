@@ -1,10 +1,18 @@
 -- N2-Q11 : Nombre de missions par jours de semaine dont la duréé moyenne des vols complétés
 SELECT
-    EXTRACT(
-        isodow
-        FROM
-            takeoff_at
-    ) AS jour,
+    CASE EXTRACT(
+            isodow
+            FROM
+                takeoff_at AT TIME ZONE 'Europe/Paris'
+        )::int
+        WHEN 1 THEN 'lundi'
+        WHEN 2 THEN 'mardi'
+        WHEN 3 THEN 'mercredi'
+        WHEN 4 THEN 'jeudi'
+        WHEN 5 THEN 'vendredi'
+        WHEN 6 THEN 'samedi'
+        WHEN 7 THEN 'dimanche'
+    END AS jour,
     COUNT(takeoff_at) AS nb_vols,
     ROUND(
         (
@@ -24,7 +32,14 @@ SELECT
 FROM
     ops.flights
 GROUP BY
-    jour
+    EXTRACT(
+        isodow
+        FROM
+            takeoff_at AT TIME ZONE 'Europe/Paris'
+    )
 ORDER BY
-    jour
-    
+    EXTRACT(
+        isodow
+        FROM
+            takeoff_at AT TIME ZONE 'Europe/Paris'
+    );
