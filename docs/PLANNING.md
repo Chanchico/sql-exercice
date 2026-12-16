@@ -56,3 +56,4 @@ Mis à jour à chaque `bilan` (voir aussi `PROGRESSION.md`).
 | Bilan | Prévu | Réalisé | Heures déclarées | Décision |
 |---|---|---|---|---|
 | fin S2 (20 déc.) | M0 terminé, niveau 2 terminé | | | |
+| décision du 16/12 | M0 interrompu après E05 ; M1 publié, démarrage anticipé | | | M0-E06 à E12 reportés (bash, tests Python, CI) : la CI et le projet `uv` sont repris dans M1-E03, E04 et E11 |

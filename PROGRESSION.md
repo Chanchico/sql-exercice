@@ -8,7 +8,7 @@
 | | |
 |---|---|
 | **Semaine** | 1 / 13 (début le lundi 7 décembre 2026) — voir `docs/PLANNING.md` |
-| **Module en cours** | M0 — Fondations |
+| **Module en cours** | M1 — Docker & Terraform (M0-E06 à E12 reportés, voir journal) |
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
@@ -21,8 +21,8 @@
 
 | Module | Thème | Statut | Note |
 |---|---|---|---|
-| M0 | Fondations : poste de travail, Git avancé, bash, Python, CI | 🔵 en cours | — |
-| M1 | Docker & Terraform (GCP) | 🔒 | — |
+| M0 | Fondations : poste de travail, Git avancé, bash, Python, CI | ⏸ interrompu après E05 ; E06–E12 reportés | — |
+| M1 | Docker & Terraform (GCP) | 🔵 publié le 16/12 | — |
 | M2 | Orchestration (Kestra, data lake GCS) | 🔒 | — |
 | M3 | Entrepôt de données (BigQuery) | 🔒 | — |
 | M4 | Analytics engineering (dbt, CI dbt) | 🔒 | — |
@@ -38,13 +38,33 @@
 | M0-E03 Protéger `main` | ✅ | 4 | 0 | 30 min | ❌ ❌ → 🟡 → ✅ : statut `rejouer` (GitHub Actions) exigé, PR obligatoire, pas de push forcé ni de suppression, aucun contournement (admin inclus), nom du ruleset corrigé (« Main Protection »). Les 2 premiers ❌ venaient d'une modification non enregistrée. Commit initial `feat(m0-E03): proctection…` (casse, faute, type) |
 | M0-E04 Conflit | 💡 | 3 | 1 | 55 min | ❌ ❌ ❌ : toujours **aucun commit de merge** dans `module-00` (historique linéaire, la ligne 3 a été retapée à la main : `retired` → `lost`) ; `exp/conflit` jamais fusionnée, capture `git lg` avec la branche encore à côté et le pager (`:`) visible. `CONFLIT.md` : texte inchangé, le choix cite une branche qui n'a pas été fusionnée. Commits : `fit(…)`, références en majuscules, messages peu clairs (« perdu », « retrouvé mais retiré »). **Rectification (bug du 12/12)** : le merge avait bien été fait en local (reflog : commit de merge présent), mais un `git pull` avec `pull.rebase=true` l'a aplati avant le push ; commits de progression de Claude poussés sur `module-00` à l'origine de la divergence. Reste à repousser un vrai commit de merge |
 | M0-E05 Rebase | ⬜ | 0 | 0 | | |
-| M0-E06 Script bash | ⬜ | 0 | 0 | | |
-| M0-E07 Projet uv | ⬜ | 0 | 0 | | |
-| M0-E08 Fonction et tests | ⬜ | 0 | 0 | | |
-| M0-E09 Script d'export | ⬜ | 0 | 0 | | |
-| M0-E10 Première CI | ⬜ | 0 | 0 | | |
-| M0-E11 (défi) Test d'intégration | ⬜ | 0 | 0 | | |
-| M0-E12 (bonus) pre-commit | ⬜ | 0 | 0 | | |
+| M0-E06 Script bash | ⏸ reporté | 0 | 0 | | |
+| M0-E07 Projet uv | ⏸ reporté (repris en M1-E03) | 0 | 0 | | |
+| M0-E08 Fonction et tests | ⏸ reporté | 0 | 0 | | |
+| M0-E09 Script d'export | ⏸ reporté (repris en M1-E04) | 0 | 0 | | |
+| M0-E10 Première CI | ⏸ reporté (repris en M1-E11) | 0 | 0 | | |
+| M0-E11 (défi) Test d'intégration | ⏸ reporté | 0 | 0 | | |
+| M0-E12 (bonus) pre-commit | ⏸ reporté | 0 | 0 | | |
+
+**Bilan du module** : —
+
+### M1 — Docker & Terraform
+
+| Exercice | Statut | Tentatives | Indices | Temps | Appréciation |
+|---|---|---|---|---|---|
+| M1-E01 Images, conteneurs, volumes, réseaux | ⬜ | 0 | 0 | | |
+| M1-E02 Google Cloud et alerte de budget | ⬜ | 0 | 0 | | |
+| M1-E03 Projet Python `skyops-ingest` | ⬜ | 0 | 0 | | |
+| M1-E04 Script d'ingestion | ⬜ | 0 | 0 | | |
+| M1-E05 Dockerfile | ⬜ | 0 | 0 | | |
+| M1-E06 Docker Compose | ⬜ | 0 | 0 | | |
+| M1-E07 Terraform : installation, auth, provider | ⬜ | 0 | 0 | | |
+| M1-E08 Bucket GCS | ⬜ | 0 | 0 | | |
+| M1-E09 Dataset BigQuery | ⬜ | 0 | 0 | | |
+| M1-E10 Reproductibilité (destroy / apply) | ⬜ | 0 | 0 | | |
+| M1-E11 Première CI du module | ⬜ | 0 | 0 | | |
+| M1-E12 (défi) `terraform plan` en CI sans clé | ⬜ | 0 | 0 | | |
+| M1-E13 (bonus) Envoi vers GCS depuis le conteneur | ⬜ | 0 | 0 | | |
 
 **Bilan du module** : —
 
@@ -172,3 +192,4 @@ amélioration en fin de niveau.
 | 2026-12-12 | bug M0-E04 : confirmé, `pull.rebase=true` + `git pull` aplatit le merge local ; avertissement ajouté à l'énoncé |
 | 2026-12-12 | indice M0-E04 1/3 |
 | 2026-12-12 | solution M0-E04 (demandée) |
+| 2026-12-16 | projet : M0-E06 à E12 reportés (M0-E05 non évalué), publication du module 1. CI obligatoire à partir de M1-E11 (au lieu de M0-E10) |
