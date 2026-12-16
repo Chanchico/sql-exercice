@@ -50,3 +50,4 @@ chanchico@chanchico:~/sql-exercice$ git lg
 main protégée le 07/12
 
 # M0-E05
+Etape une faite.
