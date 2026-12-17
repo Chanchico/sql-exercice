@@ -4,3 +4,46 @@
 Thumbs.db
 .vscode/
 .idea/
+
+
+# ==========================================
+# Python - modules/00-fondations/python
+# ==========================================
+
+# Virtual environments
+/modules/00-fondations/python/.venv/
+/modules/00-fondations/python/venv/
+/modules/00-fondations/python/ENV/
+
+# Python cache
+/modules/00-fondations/python/__pycache__/
+/modules/00-fondations/python/**/*.py[cod]
+
+# Python packaging
+/modules/00-fondations/python/build/
+/modules/00-fondations/python/dist/
+/modules/00-fondations/python/*.egg-info/
+/modules/00-fondations/python/.eggs/
+
+# Testing
+/modules/00-fondations/python/.pytest_cache/
+/modules/00-fondations/python/.coverage
+/modules/00-fondations/python/htmlcov/
+/modules/00-fondations/python/.tox/
+/modules/00-fondations/python/.nox/
+
+# Linters and type checkers
+/modules/00-fondations/python/.mypy_cache/
+/modules/00-fondations/python/.pyright/
+/modules/00-fondations/python/.ruff_cache/
+
+# Jupyter
+/modules/00-fondations/python/.ipynb_checkpoints/
+
+# uv cache (if stored inside the project)
+/modules/00-fondations/python/.uv/
+
+# Environment variables and secrets
+/modules/00-fondations/python/.env
+/modules/00-fondations/python/.env.*
+!/modules/00-fondations/python/.env.example

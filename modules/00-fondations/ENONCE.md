@@ -121,14 +121,14 @@ Sortie (sur la sortie standard, rien d'autre) : une ligne d'en-tête `base_id,nb
 triée par `nb_vols` décroissant puis `base_id`. Le script interroge la base via `docker exec` et `psql`.
 
 Critères d'acceptation
-- [ ] Commence par un shebang et `set -euo pipefail`.
-- [ ] `--help` affiche l'usage et sort avec le code `0`.
-- [ ] Sans argument, avec trop d'arguments ou avec une date au mauvais format (`13/04/2026`, `2026-4-13`) :
+- [x] Commence par un shebang et `set -euo pipefail`.
+- [x] `--help` affiche l'usage et sort avec le code `0`.
+- [x] Sans argument, avec trop d'arguments ou avec une date au mauvais format (`13/04/2026`, `2026-4-13`) :
       message d'erreur sur la **sortie d'erreur** et code de sortie `2`.
-- [ ] Si le conteneur PostgreSQL ne tourne pas : message clair sur la sortie d'erreur et code de sortie `1`.
-- [ ] `./vols_par_base.sh 2026-04-13` affiche 20 vols au total, répartis sur les bases.
-- [ ] Le fichier est exécutable dans Git (`git ls-files -s` affiche le mode `100755`).
-- [ ] [ShellCheck](https://www.shellcheck.net/) ne signale rien.
+- [x] Si le conteneur PostgreSQL ne tourne pas : message clair sur la sortie d'erreur et code de sortie `1`.
+- [x] `./vols_par_base.sh 2026-04-13` affiche 20 vols au total, répartis sur les bases.
+- [x] Le fichier est exécutable dans Git (`git ls-files -s` affiche le mode `100755`).
+- [x] [ShellCheck](https://www.shellcheck.net/) ne signale rien.
 
 ### M0-E07 — Un projet Python avec uv (≈ 1 h 30)
 
@@ -140,9 +140,9 @@ Crée un projet Python **empaqueté** dans `modules/00-fondations/python/` :
 - configuration de ruff dans `pyproject.toml` (longueur de ligne 100, et au minimum les règles `E`, `F`, `I`, `B`, `UP`).
 
 Critères d'acceptation
-- [ ] Depuis `modules/00-fondations/python/`, `uv sync` puis `uv run python -c "import skyops_tools"` fonctionnent.
-- [ ] `uv run ruff check` et `uv run ruff format --check` passent.
-- [ ] Ni `.venv/` ni `__pycache__/` ne sont commités.
+- [x] Depuis `modules/00-fondations/python/`, `uv sync` puis `uv run python -c "import skyops_tools"` fonctionnent.
+- [x] `uv run ruff check` et `uv run ruff format --check` passent.
+- [x] Ni `.venv/` ni `__pycache__/` ne sont commités.
 
 ### M0-E08 — Une fonction et ses tests (≈ 3 h)
 
