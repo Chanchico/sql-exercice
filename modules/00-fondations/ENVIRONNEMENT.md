@@ -50,3 +50,18 @@ chanchico@chanchico:~/sql-exercice$ git lg
 main protégée le 07/12
 
 # M0-E05
+
+Historique est linéaire `git lg`:
+
+```txt
+chanchico@chanchico:~/sql-exercice$ git lg
+* b05830f (HEAD -> module-00) docs(m1): publie l'énoncé du module 1 et reporte M0-E06 à E12
+* 4778106 (origin/module-00) docs(m0-e05): ajoute la fiche sur le rebase.
+* 18afcbe docs(m0): précise ENVIRONNEMENT.md
+* 9196072 docs(progression): solution M0-E04 demandée
+* 74f6405 docs(progression): indice M0-E04 1/3
+* 4ba93fe docs(m0-e04): avertit que git pull en rebase aplatit un merge local
+* 745e729 docs(progression): M0-E04 toujours incorrect (3e essai)
+* 68d51c6 fix(M0-E04): correction
+
+```
