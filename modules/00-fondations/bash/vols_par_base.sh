@@ -1,10 +1,5 @@
 #!/usr/bin/env bash   
 set -euo pipefail
-set -a 
-source .env
-set +a 
-
-DATE="${1:-}"
 
 usage() {
   cat <<EOF
@@ -16,28 +11,57 @@ Options:
 
 EOF
 }
-if (( $# > 1 )); then
-    echo "Trop d'arguments" >&2
-    usage
+
+if [[ "$1" == -h || "$1" == --help ]]; then
+    usage; exit 0
+fi
+
+# Retourne 2 si n'y a pas un seul argument
+if ((  $# != 1 )); then
+    echo "1 seul argument est nécessaire"
     exit 2
 fi
 
-while [[ $# -gt 0 ]]; do
-     case "$1" in
-        -h|--help)
-            usage
-            exit 0
-            ;;
-        *)
-            if [[ "$1" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
-                echo "date au bon format"
-                docker compose exec -T postgres psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" "SELECT departure_base_id AS base_id, COUNT(*) FROM ops.flights WHERE takeoff_at >= $1 takeoff_at <= $1 GROUP BY base_id LIMIT 10; 
-                exit 0
-            else
-                echo "argument invalide : $1" >&2
-                usage
-                exit 2
-            fi
-            ;;
-    esac
-done
+
+
+if [[ ! "$1" =~ ^([0-9]{4})-([0-9]{2})-([0-9]{2})$ ]]; then
+    echo "Mauvais format de date" >&2
+    exit 2
+fi
+
+month="${BASH_REMATCH[2]}"
+day="${BASH_REMATCH[3]}"
+
+# Retirer le zéro initial pour la comparaison numérique
+month=$((10#$month))
+day=$((10#$day))
+
+if ! (( month >= 1 && month <= 12 && day >= 1 && day <= 31 )); then
+
+    echo "Cette date n'existe pas" 
+    exit 2
+fi
+
+if ! docker exec skyops-postgres true 2>/dev/null; then
+    echo "Erreur : le conteneur postgres ne tourne pas." >&2
+    exit 1
+fi
+
+docker exec -i skyops-postgres sh -c '
+    exec psql --csv \
+        -U "$POSTGRES_USER" \
+        -d "$POSTGRES_DB" \
+        -v ON_ERROR_STOP=1 \
+        -v d="$1"
+' _ "$1" <<'SQL'
+SELECT
+    departure_base_id AS base_id,
+    COUNT(*) AS nb_vols
+FROM ops.flights
+WHERE
+    (takeoff_at AT TIME ZONE 'Europe/Paris')::date = :'d'
+GROUP BY
+    departure_base_id
+ORDER BY
+    nb_vols DESC, base_id;
+SQL
