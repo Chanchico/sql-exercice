@@ -12,17 +12,15 @@ Options:
 EOF
 }
 
-if [[ "$1" == -h || "$1" == --help ]]; then
-    usage; exit 0
-fi
-
 # Retourne 2 si n'y a pas un seul argument
 if ((  $# != 1 )); then
     echo "1 seul argument est nécessaire"
     exit 2
 fi
 
-
+if [[ "$1" == -h || "$1" == --help ]]; then
+    usage; exit 0
+fi
 
 if [[ ! "$1" =~ ^([0-9]{4})-([0-9]{2})-([0-9]{2})$ ]]; then
     echo "Mauvais format de date" >&2
