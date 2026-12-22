@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 3 h 50 (niveau 2) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 4 h 50 (niveau 2) |
 | **Indices / solutions** | 7 / 1 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -77,7 +77,7 @@
 | N2-Q08 | ✅ | 3 | 0 | 32 min | ❌ ❌ → 🟡 → ✅ : après refactor, `COUNT(*)` et mise en forme propre, résultat inchangé (8.5 pour delivery, 7.0 pour mapping, 4.2 pour search_rescue). Tentatives 1–2 ❌ : alias collés au `AS` (`asnb_missions`…), pourcentage resté entier, tri sur enum. Commits : messages tronqués ou à deux sujets, faute (« tout les lignes ») |
 | N2-Q09 | ✅ | 1 | 0 | 35 min | 🟡 → ✅ : après refactor, `CASE` supprimé (tri direct sur l'enum `severity_level`), `ASC` retiré, résultat identique (13 lignes, crash/critical 385 483,27 en tête). `HAVING` et tri complet corrects. Détail : en-tête encore maladroit (fautes : « chaques », « couplé ») ; commits : fautes (« incidant », « inutil »), un `fix(n2-q9)` à la référence mal formée |
 | N2-Q10 | 🟡 | 2 | 0 | 35 min + 1 h | 🟡 → 🟡 : `CASE` supprimé (tri direct sur l'enum `level`), résultat inchangé et correct (4 niveaux : 312, 552, 617, 66 alertes ; 42, 70, 89, 7 non acquittées ; délais 671, 705, 635, 513 min), CI verte. Reste : en-tête (« niveaux alertes », point et 2 espaces en fin de ligne) ; `EXTRACT(EPOCH FROM …)` éclaté sur 5 lignes très indentées ; dernière ligne du fichier faite d'espaces, sans saut de ligne final. Validé (🟡), pas de nouvelle tentative requise. Commits : `refactor(n2-q10)` correct |
-| N2-Q11 (défi) | ⬜ | 0 | 0 | | |
+| N2-Q11 (défi) | ❌ | 1 | 0 | 1 h | ❌ : calcul juste (7 jours, 6 437 vols au total, `FILTER` sur `completed` pour la durée, jour calculé en fuseau Paris), mais 2 écarts à l'énoncé : `jour` est un nom (`lundi`…) au lieu de l'entier 1 à 7 demandé ; alias `duree_moyen_min` au lieu de `duree_moy_min`. Tri alors fait sur l'`isodow` (correct). En-tête : « missions », « jours », faute d'accord, ne décrit pas la requête (ce sont des vols). `CASE` à 7 branches inutile. Commits : `feat(n2-q11):` avec double espace, « selectionnés par avec » |
 | N2-Q12 (bonus) | ⬜ | 0 | 0 | | |
 
 **Bilan du niveau** : —
@@ -188,3 +188,4 @@ amélioration en fin de niveau.
 | 2026-12-12 | réponse N2-Q09 : ✅ après refactor (5 min) |
 | 2026-12-12 | réponse N2-Q10 : 🟡 (tentative 1, 35 min) |
 | 2026-12-19 | réponse N2-Q10 : 🟡 (tentative 2, 1 h) |
+| 2026-12-22 | réponse N2-Q11 : ❌ (tentative 1, 1 h) |
