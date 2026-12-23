@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 6 h 35 (M0) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 6 h 40 (M0) |
 | **Indices / solutions** | 4 / 1 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -38,7 +38,7 @@
 | M0-E03 Protéger `main` | ✅ | 4 | 0 | 30 min | ❌ ❌ → 🟡 → ✅ : statut `rejouer` (GitHub Actions) exigé, PR obligatoire, pas de push forcé ni de suppression, aucun contournement (admin inclus), nom du ruleset corrigé (« Main Protection »). Les 2 premiers ❌ venaient d'une modification non enregistrée. Commit initial `feat(m0-E03): proctection…` (casse, faute, type) |
 | M0-E04 Conflit | 💡 | 3 | 1 | 55 min | ❌ ❌ ❌ : toujours **aucun commit de merge** dans `module-00` (historique linéaire, la ligne 3 a été retapée à la main : `retired` → `lost`) ; `exp/conflit` jamais fusionnée, capture `git lg` avec la branche encore à côté et le pager (`:`) visible. `CONFLIT.md` : texte inchangé, le choix cite une branche qui n'a pas été fusionnée. Commits : `fit(…)`, références en majuscules, messages peu clairs (« perdu », « retrouvé mais retiré »). **Rectification (bug du 12/12)** : le merge avait bien été fait en local (reflog : commit de merge présent), mais un `git pull` avec `pull.rebase=true` l'a aplati avant le push ; commits de progression de Claude poussés sur `module-00` à l'origine de la divergence. Reste à repousser un vrai commit de merge |
 | M0-E05 Rebase | 🟡 | 1 | 0 | 2 h | Parcours Git conforme (reflog : squash de `exp/rebase`, rebase sur `module-00`, `merge --ff-only`, branche supprimée en local et à l'origine, historique linéaire, un seul commit `docs(m0-e05)` à l'arrivée de `REBASE.md`). 4 points traités avec schémas. À améliorer : titre `##` vide en tête du fichier, fautes (« exemple », « courrante », « dans l'état du dépôt local connaît »), ligne vide manquante avant `## git reflog`, entrées du reflog inaccessibles expirant en réalité après ~30 j (pas 90). Commit `a8f9aed` : type `doc` au lieu de `docs`, touche aussi `ENVIRONNEMENT.md` (hors sujet) |
-| M0-E06 Script bash | 🟡 | 2 | 0 | 2 h 20 | ❌ → 🟡 : messages d'usage sur la sortie d'erreur, dates impossibles (31 février, 29/02/2026, mois 13, jour 00) refusées avec le code 2 via `date -d`, 29/02/2024 acceptée ; 20 vols le 13/04, conteneur arrêté → code 1, ShellCheck propre, mode 100755. Reste : bloc `month`/`day` devenu du code mort après `date -d` (à supprimer), aide peu précise (`[OPTIONS]`, espace en fin de ligne, pas d'exemple), `date -d` propre à GNU (acceptable ici). Commit initial annonçait 4 h, 2 h déclarées |
+| M0-E06 Script bash | 🟡 | 3 | 0 | 2 h 25 | ❌ → 🟡 → 🟡 : sorties d'erreur et dates impossibles corrigées (code 2), code mort supprimé, exemple ajouté dans l'aide. Reste : l'exemple `2026-23-12` est une date invalide (ordre AAAA-JJ-MM), le script la refuse ; texte d'aide aligné avec des espaces et espace en fin de ligne. Commits : `refactor` adapté. Commit initial annonçait 4 h, 2 h déclarées |
 | M0-E07 Projet uv | ⏸ reporté (repris en M1-E03) | 0 | 0 | | |
 | M0-E08 Fonction et tests | ⏸ reporté | 0 | 0 | | |
 | M0-E09 Script d'export | ⏸ reporté (repris en M1-E04) | 0 | 0 | | |
@@ -196,3 +196,4 @@ amélioration en fin de niveau.
 | 2026-12-23 | réponse M0-E05 : 🟡 (tentative 1, 2 h) |
 | 2026-12-23 | réponse M0-E06 : ❌ (tentative 1, 2 h) |
 | 2026-12-23 | réponse M0-E06 : 🟡 (tentative 2, 20 min) |
+| 2026-12-23 | réponse M0-E06 : 🟡 (tentative 3, 5 min) |
