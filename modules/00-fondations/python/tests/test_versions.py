@@ -1,31 +1,29 @@
 import pytest
 
-from skyops_tools import version
+from skyops_tools import versions as sktv
 
 
 @pytest.mark.parametrize(
-    "value, expected", [("0.1.2", (0, 1, 2)), ("10.20.30", (10, 20, 30)), ("0.0.1", (0, 0, 1))]
+    "value, expected",
+    [
+        ("0.1.2", (0, 1, 2)),
+        ("10.20.30", (10, 20, 30)),
+        ("0.0.1", (0, 0, 1)),
+        ("0.0.0", (0, 0, 0)),
+        ("01.2.3", (1, 2, 3)),
+    ],
 )
 def test_parse_version_valid(value, expected):
-    assert version.parse_version(value) == expected
+    assert sktv.parse_version(value) == expected
 
 
 @pytest.mark.parametrize(
-    "value", ["0.01.0", "10.20.b", "", "abc", "ab", "v1.2.3", "b.2.a", "1.2.6.7", "0,0,0"]
+    "value",
+    ["10.20.b", "", "abc", "ab", "v1.2.3", "b.2.a", "1.2.6.7", "0,0,0", "1..2", ".1.2", "1.2."],
 )
 def test_parse_version_not_valid(value):
     with pytest.raises(ValueError):
-        version.parse_version(value)
-
-
-@pytest.mark.parametrize("value", [("0", "01", "0"), ("1", "02", "3")])
-def test_contain_zero_before_number_True(value):
-    assert version.has_leading_zero(value) is True
-
-
-@pytest.mark.parametrize("value", [("0", "0", "1"), ("10", "20", "30")])
-def test_contain_zero_before_number_false(value):
-    assert version.has_leading_zero(value) is False
+        sktv.parse_version(value)
 
 
 @pytest.mark.parametrize(
@@ -51,4 +49,4 @@ def test_contain_zero_before_number_false(value):
 @pytest.mark.parametrize("descending", [False, True])
 def test_sort_versions(versions, expected, descending):
     want = expected[::-1] if descending else expected
-    assert version.sort_versions(versions, descending=descending) == want
+    assert sktv.sort_versions(versions, descending=descending) == want

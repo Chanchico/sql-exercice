@@ -12,7 +12,7 @@ Lève ValueError si une version n'est pas valide.
 """
 
 
-def parse_version(version: str):
+def parse_version(version: str) -> tuple:
     """
     Valide une version "majeur.mineur.patch" et la convertit en tuple d'entiers.
 
@@ -25,8 +25,7 @@ def parse_version(version: str):
     if (
         not is_only_contain_point_or_digit(version)  # caractère interdit ou chaîne vide
         or not is_tuple_len_three(version_tuple)  # pas exactement 3 parties
-        or has_leading_zero(version_tuple)  # zéro en tête, ex. "01"
-        or is_zero_version(version_tuple) > 0  # version "0.0.0"
+        or "" in version_tuple  # partie vide, ex. "1..2"
     ):
         raise ValueError("la chaine n'est pas de forme entier.entier.entier")
 
@@ -42,17 +41,6 @@ def is_only_contain_point_or_digit(s):
 def is_tuple_len_three(the_tuple: tuple):
     """Vrai si le tuple a exactement 3 éléments."""
     return len(the_tuple) == 3
-
-
-def has_leading_zero(the_tuple):
-    """Vrai si une partie de plus d'un caractère commence par "0"."""
-    # "0" seul est autorisé, "01" ne l'est pas
-    return any(len(e) > 1 and e.startswith("0") for e in the_tuple)
-
-
-def is_zero_version(the_tuple):
-    """Vrai si toutes les parties valent 0."""
-    return all(int(e) == 0 for e in the_tuple)
 
 
 def sort_versions(versions: list[str], descending: bool = False) -> list[str]:
@@ -76,7 +64,7 @@ def sort_versions(versions: list[str], descending: bool = False) -> list[str]:
     )
 
 
-def compare_versions(v1: tuple, v2: tuple) -> bool:
+def compare_versions(v1: tuple, v2: tuple) -> str:
     """ "
     Compare les version et indique le résultat par rapport à v1
     """
