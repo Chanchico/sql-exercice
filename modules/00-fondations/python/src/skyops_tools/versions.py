@@ -65,7 +65,7 @@ def sort_versions(versions: list[str], descending: bool = False) -> list[str]:
 
 
 def compare_versions(v1: tuple, v2: tuple) -> str:
-    """ "
+    """
     Compare les version et indique le résultat par rapport à v1
     """
     # Renvoie "higher", "inferior" ou "equal" (une chaîne, pas un booléen)
