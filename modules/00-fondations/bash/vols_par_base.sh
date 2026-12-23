@@ -6,8 +6,8 @@ usage() {
 Usage: $(basename "$0") [OPTIONS]
 
 Options:
-    -h, --help         Afficher cette aide
-    AAAA-MM-JJ         format de date 
+    -h, --help                          Afficher cette aide
+    AAAA-MM-JJ -> 2026-23-12            format de date 
 
 EOF
 }
@@ -28,20 +28,8 @@ if [[ ! "$1" =~ ^([0-9]{4})-([0-9]{2})-([0-9]{2})$ ]]; then
 	exit 2
 fi
 
+# Dépend de GNU date (option -d) : OK sous Linux/WSL, pas sur macOS.
 if ! date -d "$1" >/dev/null 2>&1; then
-	echo "Cette date n'existe pas" >&2
-	exit 2
-fi
-
-month="${BASH_REMATCH[2]}"
-day="${BASH_REMATCH[3]}"
-
-# Retirer le zéro initial pour la comparaison numérique
-month=$((10#$month))
-day=$((10#$day))
-
-if ! ((month >= 1 && month <= 12 && day >= 1 && day <= 31)); then
-
 	echo "Cette date n'existe pas" >&2
 	exit 2
 fi
