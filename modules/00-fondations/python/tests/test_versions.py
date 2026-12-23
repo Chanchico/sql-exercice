@@ -19,7 +19,21 @@ def test_parse_version_valid(value, expected):
 
 @pytest.mark.parametrize(
     "value",
-    ["10.20.b", "", "abc", "ab", "v1.2.3", "b.2.a", "1.2.6.7", "0,0,0", "1..2", ".1.2", "1.2."],
+    [
+        "10.20.b",
+        "",
+        "abc",
+        "ab",
+        "v1.2.3",
+        "b.2.a",
+        "1.2.6.7",
+        "0,0,0",
+        "1..2",
+        ".1.2",
+        "1.2.",
+        " 1.2.3",
+        "1.12",
+    ],
 )
 def test_parse_version_not_valid(value):
     with pytest.raises(ValueError):

@@ -10,11 +10,10 @@ Exemple :
 Lève ValueError si une version n'est pas valide.
 """
 
-
 import string
 
 
-def parse_version(version: str) -> tuple:
+def parse_version(version: str) -> tuple[int, int, int]:
     """
     Valide une version et la convertit en tuple d'entiers.
 
