@@ -3,11 +3,11 @@ set -euo pipefail
 
 usage() {
 	cat <<EOF
-Usage: $(basename "$0") [OPTIONS]
+Usage: vols_par_base.sh AAAA-MM-JJ | --help
 
 Options:
     -h, --help                          Afficher cette aide
-    AAAA-MM-JJ -> 2026-23-12            format de date 
+    AAAA-MM-JJ -> 2026-12-23            format de date 
 
 EOF
 }
