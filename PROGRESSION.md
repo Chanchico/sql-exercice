@@ -200,3 +200,4 @@ amélioration en fin de niveau.
 | 2026-12-23 | réponse M0-E06 : ✅ (tentative 4, 5 min) |
 | 2026-12-23 | réponse M0-E07 : 🟡 (tentative 1, 30 min) |
 | 2026-12-23 | réponse M0-E07 : ✅ (tentative 2, 10 min) |
+| 2026-12-23 | réponse M0-E09 : refusée (aucun `export_vols.py` ; le commit `m0-e09` contient le travail de M0-E08), pas de tentative, temps non enregistré |
