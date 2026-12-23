@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 7 h 25 (M0) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 17 h 25 (M0) |
 | **Indices / solutions** | 4 / 1 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -40,7 +40,7 @@
 | M0-E05 Rebase | 🟡 | 1 | 0 | 2 h | Parcours Git conforme (reflog : squash de `exp/rebase`, rebase sur `module-00`, `merge --ff-only`, branche supprimée en local et à l'origine, historique linéaire, un seul commit `docs(m0-e05)` à l'arrivée de `REBASE.md`). 4 points traités avec schémas. À améliorer : titre `##` vide en tête du fichier, fautes (« exemple », « courrante », « dans l'état du dépôt local connaît »), ligne vide manquante avant `## git reflog`, entrées du reflog inaccessibles expirant en réalité après ~30 j (pas 90). Commit `a8f9aed` : type `doc` au lieu de `docs`, touche aussi `ENVIRONNEMENT.md` (hors sujet) |
 | M0-E06 Script bash | ✅ | 4 | 0 | 2 h 30 | ❌ → 🟡 → 🟡 → ✅ : sorties d'erreur, dates impossibles (code 2), conteneur absent (code 1), 20 vols le 13/04, ShellCheck propre, 100755, code mort retiré, aide avec exemple valide. Reste : espace en fin de ligne dans l'aide ; 4 allers-retours dont 2 pour des détails de finition (relire l'aide avant `réponse:`). Commit initial annonçait 4 h, 2 h déclarées |
 | M0-E07 Projet uv | ✅ | 2 | 0 | 40 min | 🟡 → ✅ : règles ruff `E`, `F`, `I`, `B`, `UP` (+ `SIM`) au complet, `target-version` retiré, auteur et description renseignés ; `uv sync`, import, `ruff check` et `ruff format --check` passent sur un clone propre, `uv.lock` commité, ni `.venv/` ni `__pycache__/`. Reste : l'email personnel est écrit en clair dans `pyproject.toml` (dépôt public ; masqué en M0-E02), `README.md` vide, nom d'auteur différent de l'identité Git. Commit : `refactor` adapté, double espace |
-| M0-E08 Fonction et tests | ⏸ reporté | 0 | 0 | | |
+| M0-E08 Fonction et tests | ❌ | 1 | 0 | 10 h | 32 tests verts, ruff propre, tri correct (`1.9.0`, `1.10.1`, `1.12.0`). ❌ : modules nommés `version.py` / `test_version.py` au lieu de `versions.py` / `test_versions.py` (`skyops_tools.versions` introuvable) ; `parse_version` rejette `0.0.0` et les zéros en tête, ce que l'énoncé ne demande pas (format `entier.entier.entier`) ; `parse_version` sans annotation de retour. À noter : `str.isdigit()` accepte des chiffres non ASCII (`١.٢.٣`), quicksort maison alors que le tri de Python existe, `compare_versions` annoncé `-> bool` mais renvoie une chaîne, `is_zero_version(...) > 0` compare un booléen à un entier, point d'entrée `main` de `pyproject.toml` cassé. Commit sous la mauvaise référence (`m0-e09`), durée dans le message |
 | M0-E09 Script d'export | ⏸ reporté (repris en M1-E04) | 0 | 0 | | |
 | M0-E10 Première CI | ⏸ reporté (repris en M1-E11) | 0 | 0 | | |
 | M0-E11 (défi) Test d'intégration | ⏸ reporté | 0 | 0 | | |
@@ -201,3 +201,4 @@ amélioration en fin de niveau.
 | 2026-12-23 | réponse M0-E07 : 🟡 (tentative 1, 30 min) |
 | 2026-12-23 | réponse M0-E07 : ✅ (tentative 2, 10 min) |
 | 2026-12-23 | réponse M0-E09 : refusée (aucun `export_vols.py` ; le commit `m0-e09` contient le travail de M0-E08), pas de tentative, temps non enregistré |
+| 2026-12-23 | réponse M0-E08 : ❌ (tentative 1, 10 h) |
