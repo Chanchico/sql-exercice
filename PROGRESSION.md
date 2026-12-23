@@ -12,7 +12,7 @@
 | **Niveau SQL en cours** | 2 — Agrégats |
 | **Niveaux SQL terminés** | 1 / 10 |
 | **Modules terminés** | 0 / 5 (phase 1) |
-| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 17 h 45 (M0) |
+| **Heures déclarées** | ≈ 9–10 h (niveau 1) · 17 h 55 (M0) |
 | **Indices / solutions** | 4 / 1 |
 | **Hygiène Git** | C — en progrès, voir « À retravailler » |
 | **Prochain bilan** | fin de semaine 2 (20 décembre) |
@@ -40,7 +40,7 @@
 | M0-E05 Rebase | 🟡 | 1 | 0 | 2 h | Parcours Git conforme (reflog : squash de `exp/rebase`, rebase sur `module-00`, `merge --ff-only`, branche supprimée en local et à l'origine, historique linéaire, un seul commit `docs(m0-e05)` à l'arrivée de `REBASE.md`). 4 points traités avec schémas. À améliorer : titre `##` vide en tête du fichier, fautes (« exemple », « courrante », « dans l'état du dépôt local connaît »), ligne vide manquante avant `## git reflog`, entrées du reflog inaccessibles expirant en réalité après ~30 j (pas 90). Commit `a8f9aed` : type `doc` au lieu de `docs`, touche aussi `ENVIRONNEMENT.md` (hors sujet) |
 | M0-E06 Script bash | ✅ | 4 | 0 | 2 h 30 | ❌ → 🟡 → 🟡 → ✅ : sorties d'erreur, dates impossibles (code 2), conteneur absent (code 1), 20 vols le 13/04, ShellCheck propre, 100755, code mort retiré, aide avec exemple valide. Reste : espace en fin de ligne dans l'aide ; 4 allers-retours dont 2 pour des détails de finition (relire l'aide avant `réponse:`). Commit initial annonçait 4 h, 2 h déclarées |
 | M0-E07 Projet uv | ✅ | 2 | 0 | 40 min | 🟡 → ✅ : règles ruff `E`, `F`, `I`, `B`, `UP` (+ `SIM`) au complet, `target-version` retiré, auteur et description renseignés ; `uv sync`, import, `ruff check` et `ruff format --check` passent sur un clone propre, `uv.lock` commité, ni `.venv/` ni `__pycache__/`. Reste : l'email personnel est écrit en clair dans `pyproject.toml` (dépôt public ; masqué en M0-E02), `README.md` vide, nom d'auteur différent de l'identité Git. Commit : `refactor` adapté, double espace |
-| M0-E08 Fonction et tests | ❌ | 3 | 0 | 10 h 20 | ❌ → 🟡 → ❌ : la refonte (`sorted` avec `parse_version` en clé, chiffres ASCII uniquement) est bonne et les 32 tests passent, mais `ruff format --check` échoue (`versions.py` : lignes vides autour de `import string`, pas de saut de ligne final) → critère « ruff passe » non rempli. Reste de la tentative 2 : `-> tuple` au lieu de `tuple[int, int, int]`, tests manquants (`"1.12"`, `" 1.2.3"`, non-mutation, chiffres non ASCII). Commit `refactor(M0-E08)` : référence en majuscules. 10 h pour ≈ 3 h prévues : à examiner au bilan |
+| M0-E08 Fonction et tests | ✅ | 4 | 0 | 10 h 30 | ❌ → 🟡 → ❌ → ✅ : `sorted` avec `parse_version` en clé, `-> tuple[int, int, int]`, chiffres ASCII uniquement, 34 tests verts (cas `"1.12"` et `" 1.2.3"` ajoutés), ruff `check` et `format --check` propres. Reste : pas de test de non-mutation de la liste. Git : fichiers mal nommés puis corrigés, commit sous la mauvaise référence (`m0-e09`), push oublié une fois, références en majuscules, doublons de messages. 10 h 30 pour ≈ 3 h prévues : à examiner au bilan |
 | M0-E09 Script d'export | ⏸ reporté (repris en M1-E04) | 0 | 0 | | |
 | M0-E10 Première CI | ⏸ reporté (repris en M1-E11) | 0 | 0 | | |
 | M0-E11 (défi) Test d'intégration | ⏸ reporté | 0 | 0 | | |
@@ -205,3 +205,4 @@ amélioration en fin de niveau.
 | 2026-12-23 | réponse M0-E08 : refusée (commit non poussé), pas de tentative |
 | 2026-12-23 | réponse M0-E08 : 🟡 (tentative 2, 10 min) |
 | 2026-12-23 | réponse M0-E08 : ❌ (tentative 3, 10 min ; régression `ruff format --check`) |
+| 2026-12-23 | réponse M0-E08 : ✅ (tentative 4, 10 min) |
