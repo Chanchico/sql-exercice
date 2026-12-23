@@ -1,10 +1,10 @@
 [project]
 name = "skyops-tools"
 version = "0.1.0"
-description = "Add your description here"
+description = "Apprentissage de configuration d'un projet sous uv"
 readme = "README.md"
 authors = [
-    { name = "Your Name", email = "you@example.com" }
+    { name = "Jean-François TRAVERSI", email = "juanfranciscotraversi@gmail.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
@@ -26,20 +26,16 @@ dev = [
 
 [tool.ruff]
 
-# Version minimale de Python ciblée
-target-version = "py313"
 
 # Longueur maximale des lignes
 line-length = 100
 
 [tool.ruff.lint]
 select = [
-    "E4",   # Erreurs pycodestyle
-    "E7",   # Erreurs pycodestyle
-    "E9",   # Erreurs critiques
+    "E",    # Erreurs pycodestyle
     "F",    # Pyflakes
     "I",    # Organisation des imports
-    "B",    # Bonnes pratiques
+    "B",    # Bugs probables (flake8-bugbear)
     "UP",   # Modernisation Python
     "SIM",  # Simplification du code
 ]
